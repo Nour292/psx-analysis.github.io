@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-27T20:25:41Z",
+ "updated": "2026-11-30T15:52:17Z",
  "days": 90,
  "rows": [
   {
@@ -464,6 +464,82 @@
    ]
   },
   {
+   "symbol": "FFC",
+   "quarter": {
+    "label": "Q3 2026",
+    "pat": 22318589.0,
+    "prev": 19184539.0,
+    "change": 16.3
+   },
+   "flagged": 8,
+   "items": [
+    {
+     "date": "2026-11-30",
+     "title": "Appointment of Director",
+     "flags": [
+      "Management"
+     ],
+     "doc": "290377"
+    },
+    {
+     "date": "2026-11-17",
+     "title": "Dispatch of Interim Dividend Warrants",
+     "flags": [
+      "Dividend"
+     ],
+     "doc": "289365"
+    },
+    {
+     "date": "2026-11-05",
+     "title": "General Meetings / Briefing Sessions",
+     "flags": [
+      "Meeting"
+     ],
+     "doc": ""
+    },
+    {
+     "date": "2026-11-03",
+     "title": "General Meetings / Briefing Sessions",
+     "flags": [
+      "Meeting"
+     ],
+     "doc": "288487"
+    },
+    {
+     "date": "2026-11-02",
+     "title": "Disclosure of Interest by a Director CEO, or Executive of a listed company and their Spouses and the Substantial Shareholders u/c 5.6.1.(d) of PSX Regulations",
+     "flags": [
+      "Insider"
+     ],
+     "doc": ""
+    },
+    {
+     "date": "2026-10-29",
+     "title": "Disclosure of Interest by a Director CEO, or Executive of a listed company and their Spouses and the Substantial Shareholders u/c 5.6.1.(d) of PSX Regulations",
+     "flags": [
+      "Insider"
+     ],
+     "doc": ""
+    },
+    {
+     "date": "2026-10-28",
+     "title": "Financial Results for the Quarter Ended 30 Sep 2026",
+     "flags": [
+      "Results"
+     ],
+     "doc": "287242"
+    },
+    {
+     "date": "2026-10-21",
+     "title": "242nd Board of Directors Meeting",
+     "flags": [
+      "Board meeting"
+     ],
+     "doc": "286309"
+    }
+   ]
+  },
+  {
    "symbol": "IPAK",
    "quarter": {
     "label": "Q1 2027",
@@ -542,80 +618,6 @@
       "Board meeting"
      ],
      "doc": "282137"
-    }
-   ]
-  },
-  {
-   "symbol": "FFC",
-   "quarter": {
-    "label": "Q3 2026",
-    "pat": 22318589.0,
-    "prev": 19184539.0,
-    "change": 16.3
-   },
-   "flagged": 7,
-   "items": [
-    {
-     "date": "2026-11-17",
-     "title": "Dispatch of Interim Dividend Warrants",
-     "flags": [
-      "Dividend"
-     ],
-     "doc": "289365"
-    },
-    {
-     "date": "2026-11-05",
-     "title": "General Meetings / Briefing Sessions",
-     "flags": [
-      "Meeting"
-     ],
-     "doc": ""
-    },
-    {
-     "date": "2026-11-03",
-     "title": "General Meetings / Briefing Sessions",
-     "flags": [
-      "Meeting"
-     ],
-     "doc": "288487"
-    },
-    {
-     "date": "2026-11-02",
-     "title": "Disclosure of Interest by a Director CEO, or Executive of a listed company and their Spouses and the Substantial Shareholders u/c 5.6.1.(d) of PSX Regulations",
-     "flags": [
-      "Insider"
-     ],
-     "doc": ""
-    },
-    {
-     "date": "2026-10-29",
-     "title": "Notice of Corporate Briefing Session",
-     "flags": [],
-     "doc": "287664"
-    },
-    {
-     "date": "2026-10-29",
-     "title": "Disclosure of Interest by a Director CEO, or Executive of a listed company and their Spouses and the Substantial Shareholders u/c 5.6.1.(d) of PSX Regulations",
-     "flags": [
-      "Insider"
-     ],
-     "doc": ""
-    },
-    {
-     "date": "2026-10-28",
-     "title": "Financial Results for the Quarter Ended 30 Sep 2026",
-     "flags": [
-      "Results"
-     ],
-     "doc": "287242"
-    },
-    {
-     "date": "2026-10-21",
-     "title": "242nd Board of Directors Meeting",
-     "flags": [
-      "Board meeting"
-     ],
-     "doc": "286309"
     }
    ]
   },
@@ -836,12 +838,6 @@
       "Board meeting"
      ],
      "doc": "283202"
-    },
-    {
-     "date": "2026-09-14",
-     "title": "PUBLIC NOTICE - Intimation Regarding Circulation of Fraudulent Online Content and AI-Generated / Deepfake Material Misusing the Name and Likeness of Mr. Arif Habib",
-     "flags": [],
-     "doc": "282606"
     }
    ]
   },
@@ -988,6 +984,14 @@
    "flagged": 6,
    "items": [
     {
+     "date": "2026-11-30",
+     "title": "Submission of Auditor Certificate Regarding Subscription of Right Shares by Directors and Substantial Shareholders",
+     "flags": [
+      "Corporate action"
+     ],
+     "doc": "290384"
+    },
+    {
      "date": "2026-11-27",
      "title": "Right Share Subscription Amount By Director and Substantial Sharholders",
      "flags": [],
@@ -1003,20 +1007,6 @@
      "date": "2026-11-26",
      "title": "ZAL | Zarea Limited -CDC Notice",
      "flags": [],
-     "doc": ""
-    },
-    {
-     "date": "2026-11-26",
-     "title": "ZAL | Zarea Limited -NCCPL Notice",
-     "flags": [],
-     "doc": ""
-    },
-    {
-     "date": "2026-11-19",
-     "title": "ZAL | Zarea Limited -45.71% Right Issue PKR.25/- Per Ordinary Shares",
-     "flags": [
-      "Corporate action"
-     ],
      "doc": ""
     },
     {
@@ -1199,7 +1189,7 @@
    "items": [
     {
      "date": "2026-11-25",
-     "title": "Financial Results for the Quarter Ended September 30, 2026",
+     "title": "Financial Results for the Quarter Ended September 30, 2026 REVOKED",
      "flags": [
       "Results"
      ],
