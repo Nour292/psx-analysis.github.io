@@ -608,7 +608,7 @@ body{font-family:var(--font);background:var(--bg);color:var(--text);min-height:1
 <!-- MY PORTFOLIO (qasim-Portfolio sheet) -->
 <div id="pgQasimPortfolio" class="open">
   <div class="overlay-nav">
-    <span class="overlay-title">💼 My Portfolio <span style="font-size:10px;color:var(--emerald);font-weight:700;margin-left:4px">v4.01</span></span>
+    <span class="overlay-title">💼 My Portfolio <span style="font-size:10px;color:var(--emerald);font-weight:700;margin-left:4px">v4.02</span></span>
     <span class="asof-badge" id="asofBadge" style="display:none">📅 <span id="asofVal"></span></span>
     <span class="user-badge" id="userBadge">👤 <span id="userBadgeName"></span><button class="logout-btn" onclick="doLogout()">Logout</button></span>
     <button class="btn btn-ghost" onclick="loadQasimPortfolio()" style="font-size:11px">↺ Refresh</button>
@@ -663,6 +663,8 @@ body{font-family:var(--font);background:var(--bg);color:var(--text);min-height:1
         <option value="Sell">Sell</option>
         <option value="Dividend">Dividend</option>
         <option value="Deposit">Deposit</option>
+        <option value="Withdraw">Withdraw</option>
+        <option value="Adjustment">Adjustment</option>
       </select>
       <select id="qsStockFilter" onchange="renderQasimStock()" style="background:var(--bg);color:var(--text);border:1px solid var(--border);border-radius:var(--radius-sm);padding:8px 12px;font-size:12.5px;outline:none;font-family:var(--font)">
         <option value="">All Stocks</option>
@@ -718,6 +720,7 @@ body{font-family:var(--font);background:var(--bg);color:var(--text);min-height:1
             <option value="Sell">Sell</option>
             <option value="Dividend">Dividend</option>
             <option value="Deposit">Deposit</option>
+            <option value="Withdraw">Withdraw</option>
             <option value="Adjustment">Adjustment</option>
           </select>
         </div>
