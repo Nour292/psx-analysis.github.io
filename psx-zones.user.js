@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         PSX Zones
 // @namespace    https://nour292.github.io/psx-analysis.github.io/
-// @version      1.16
+// @version      1.18
 // @description  Copies the app's Buy/Exit zones and draws them on the TradingView chart
 // @match        https://nour292.github.io/psx-analysis.github.io/index.html*
 // @match        https://www.tradingview.com/chart/*
@@ -59,7 +59,22 @@
   const f2 = v => (Math.round(v * 100) / 100).toString();
   const MINE = /^(Buy [12]|Exit [12]|Stop |Trailing Stop )/;
   const GREEN = '#10b981', PURPLE = '#a78bfa', RED = '#ef4444';
+  // v1.17: zones are drawn on screen only, never saved to the TradingView layout,
+  // so they no longer pile up on every ticker you open (Basic plan limit = 30 drawings)
+  const NOSAVE = { disableSave: true, disableUndo: true };
   let busy = false, lastKey = '';
+
+  // v1.18: TradingView keeps the previous ticker's zones in memory (hidden) and counts them
+  // toward the 30-drawing limit. Remove our zones that belong to any other ticker.
+  function purgeOtherTickers(chart) {
+    try {
+      const m = chart._chartWidget.model();
+      const mm = m.model();
+      const txt = t => { try { return String(t.properties().childs().text.value() || ''); } catch (e) { return ''; } };
+      const stale = mm.allLineToolsIncludingHidden().filter(t => MINE.test(txt(t)) && !t.isActualSymbol());
+      if (stale.length) m.removeSources(stale);
+    } catch (e) { /* internal API changed — ignore */ }
+  }
 
   async function draw() {
     if (busy) return;
@@ -68,6 +83,7 @@
     let chart;
     try { chart = api.activeChart(); } catch (e) { return; }
     if (!chart) return;
+    purgeOtherTickers(chart);
     const sym = String(chart.symbol() || '').split(':').pop().toUpperCase();
     // Fix 4: get current timeframe so T2 and cache key are timeframe-aware
     let res = 'D';
@@ -110,7 +126,7 @@
           const text = name + '  ' + f2(a.lo) + '–' + f2(a.hi);
           const id = await chart.createMultipointShape(
             [{ time: T1, price: a.lo }, { time: T2, price: a.hi }],
-            { shape: 'rectangle', text });
+            { shape: 'rectangle', text, ...NOSAVE });
           const e = chart.getShapeById(id);
           e.setProperties({
             color, backgroundColor: color, linewidth: 1, transparency: 85,
@@ -123,7 +139,7 @@
           if (ex.lo === ex.hi) {
             if (!same()) throw new Error('symbol changed');
             const sl = 'Exit ' + (i + 1) + '  ' + f2(ex.hi);
-            const id = await chart.createShape({time: T1, price: ex.hi}, {shape: 'horizontal_line', text: sl});
+            const id = await chart.createShape({time: T1, price: ex.hi}, {shape: 'horizontal_line', text: sl, ...NOSAVE});
             chart.getShapeById(id).setProperties({linecolor: '#ffffff', color: '#ffffff', linewidth: 1, linestyle: 0, showLabel: true, text: sl, textColor: '#ffffff'});
           } else {
             await box('Exit ' + (i + 1), ex, PURPLE);
@@ -134,7 +150,7 @@
           if(inExit>=0&&z.trailingStop&&z.trailingStop[inExit]!=null){sv=z.trailingStop[inExit];sl='Trailing Stop '+f2(sv);}
           else if(priceZone==='below'&&z.stopBuy2!=null){sv=z.stopBuy2;sl='Stop (B2) '+f2(sv);}
           else if(z.stop!=null){sv=z.stop;sl='Stop '+f2(sv);}
-          if(sv!=null&&same()){const id=await chart.createShape({time:T1,price:sv},{shape:'horizontal_line',text:sl});chart.getShapeById(id).setProperties({linecolor:RED,color:RED,linewidth:1,showLabel:true,text:sl,textColor:'#ffffff'});}
+          if(sv!=null&&same()){const id=await chart.createShape({time:T1,price:sv},{shape:'horizontal_line',text:sl,...NOSAVE});chart.getShapeById(id).setProperties({linecolor:RED,color:RED,linewidth:1,showLabel:true,text:sl,textColor:'#ffffff'});}
         }
       }
       // label text white (set again after the shapes exist)
@@ -142,7 +158,7 @@
         const e = chart.getShapeById(sh.id);
         if (MINE.test(String(e.getProperties().text || ''))) e.setProperties({ textColor: '#ffffff' });
       }
-      document.documentElement.setAttribute('data-psx-ver', '1.16');
+      document.documentElement.setAttribute('data-psx-ver', '1.18');
       lastKey = same() ? key : '';
     } catch (e) { console.warn('[PSX Zones]', e); }
     busy = false;
