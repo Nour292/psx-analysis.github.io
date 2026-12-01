@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T11:53:40Z",
+ "updated": "2026-12-01T12:15:07Z",
  "trigger": "manual",
  "universe": 760,
  "after_filter1": 192,
@@ -10,7 +10,7 @@
   "Review": 0,
   "Override": 0,
   "Active": 13,
-  "Dropped": 5
+  "Dropped": 0
  },
  "rows": [
   {
@@ -180,55 +180,6 @@
    ],
    "divYears": 22,
    "reason": ""
-  },
-  {
-   "symbol": "BERG",
-   "status": "Dropped",
-   "price": 104.75,
-   "yield": 4.19,
-   "profit": [],
-   "divYears": null,
-   "reason": "Left the liquidity or dividend pool"
-  },
-  {
-   "symbol": "GRR",
-   "status": "Dropped",
-   "price": 16.98,
-   "yield": 17.75,
-   "profit": [],
-   "divYears": null,
-   "reason": "Left the liquidity or dividend pool"
-  },
-  {
-   "symbol": "KOHTM",
-   "status": "Dropped",
-   "price": 91.14,
-   "yield": 1.63,
-   "profit": [],
-   "divYears": null,
-   "reason": "Left the liquidity or dividend pool"
-  },
-  {
-   "symbol": "NATF",
-   "status": "Dropped",
-   "price": 333.71,
-   "yield": 3.51,
-   "profit": [],
-   "divYears": null,
-   "reason": "Left the liquidity or dividend pool"
-  },
-  {
-   "symbol": "ZAL",
-   "status": "Dropped",
-   "price": 29.87,
-   "yield": 2.33,
-   "profit": [
-    1379010.0,
-    671052.0,
-    292811.0
-   ],
-   "divYears": 2,
-   "reason": "Dividend record under 3 years"
   }
  ]
 }
