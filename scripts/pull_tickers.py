@@ -21,6 +21,7 @@ COMPANY_URL = "https://dps.psx.com.pk/company/"
 TV_URL = "https://scanner.tradingview.com/pakistan/scan"
 MIN_DIV_YEARS = 3
 OUT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "tickers", "list.json")
+HIST_DIR = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "tickers", "history")
 UA = {"User-Agent": "Mozilla/5.0"}
 
 
@@ -209,6 +210,11 @@ def main(trigger):
               "after_filter3": after_f3, "counts": counts, "rows": rows}
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     with open(OUT, "w", encoding="utf-8") as fh:
+        json.dump(result, fh, indent=1)
+    os.makedirs(HIST_DIR, exist_ok=True)
+    month_key = datetime.now(timezone.utc).strftime("%Y-%m")
+    hist_file = os.path.join(HIST_DIR, month_key + ".json")
+    with open(hist_file, "w", encoding="utf-8") as fh:
         json.dump(result, fh, indent=1)
     print("Screener rows %d | after filters 1-2: %d | %s" % (len(screener), len(cand), counts))
     print("PASS:", ", ".join(r["symbol"] + ":" + r["status"] for r in rows if r["status"] in ("New", "Active")))
