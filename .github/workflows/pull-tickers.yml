@@ -2,6 +2,8 @@ name: Pull tickers
 on:
   schedule:
     - cron: '0 3 1 * *'   # 1st of every month, 08:00 Pakistan time
+    - cron: '0 3 2 * *'   # 2nd – fallback if 1st was missed
+    - cron: '0 3 3 * *'   # 3rd – fallback if 1st and 2nd were missed
   workflow_dispatch:       # "Run now" button in the web app
   push:
     paths:
@@ -17,12 +19,28 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Skip if already ran this month
+        id: check
+        if: github.event_name == 'schedule'
+        run: |
+          last=$(git log -1 --format="%ci" -- tickers/list.json)
+          last_ym=$(date -d "$last" +%Y-%m 2>/dev/null || echo "0000-00")
+          this_ym=$(date -u +%Y-%m)
+          if [ "$last_ym" = "$this_ym" ]; then
+            echo "already_ran=true" >> $GITHUB_OUTPUT
+            echo "Already ran this month ($this_ym) — skipping."
+          else
+            echo "already_ran=false" >> $GITHUB_OUTPUT
+          fi
       - uses: actions/setup-python@v5
+        if: steps.check.outputs.already_ran != 'true'
         with:
           python-version: '3.12'
       - name: Pull and filter tickers
+        if: steps.check.outputs.already_ran != 'true'
         run: python scripts/pull_tickers.py ${{ github.event_name == 'schedule' && 'schedule' || 'manual' }}
       - name: Save list
+        if: steps.check.outputs.already_ran != 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
