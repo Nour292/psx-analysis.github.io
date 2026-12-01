@@ -1,22 +1,22 @@
 {
- "updated": "2026-11-15T08:32:17Z",
+ "updated": "2026-12-01T11:53:40Z",
  "trigger": "manual",
- "universe": 755,
- "after_filter1": 191,
- "candidates": 77,
- "after_filter3": 18,
+ "universe": 760,
+ "after_filter1": 192,
+ "candidates": 78,
+ "after_filter3": 13,
  "counts": {
   "New": 0,
   "Review": 0,
   "Override": 0,
-  "Active": 18,
-  "Dropped": 1
+  "Active": 13,
+  "Dropped": 5
  },
  "rows": [
   {
    "symbol": "AGP",
    "status": "Active",
-   "price": 156.37,
+   "price": 155.44,
    "yield": 5.12,
    "profit": [
     2360314.0,
@@ -29,7 +29,7 @@
   {
    "symbol": "AHCL",
    "status": "Active",
-   "price": 13.65,
+   "price": 14.1,
    "yield": 7.73,
    "profit": [
     44480631.0,
@@ -42,7 +42,7 @@
   {
    "symbol": "AICL",
    "status": "Active",
-   "price": 89.6,
+   "price": 81.72,
    "yield": 5.27,
    "profit": [
     5132718.0,
@@ -53,22 +53,9 @@
    "reason": ""
   },
   {
-   "symbol": "BERG",
-   "status": "Active",
-   "price": 109.78,
-   "yield": 4.19,
-   "profit": [
-    309427.0,
-    298523.0,
-    262863.0
-   ],
-   "divYears": 3,
-   "reason": ""
-  },
-  {
    "symbol": "BOP",
    "status": "Active",
-   "price": 31.39,
+   "price": 30.92,
    "yield": 10.21,
    "profit": [
     15937630.0,
@@ -81,7 +68,7 @@
   {
    "symbol": "FCCL",
    "status": "Active",
-   "price": 61.71,
+   "price": 60.24,
    "yield": 2.84,
    "profit": [
     16182912.0,
@@ -94,7 +81,7 @@
   {
    "symbol": "FFC",
    "status": "Active",
-   "price": 569.12,
+   "price": 578.01,
    "yield": 9.24,
    "profit": [
     73564267.0,
@@ -105,23 +92,10 @@
    "reason": ""
   },
   {
-   "symbol": "GRR",
-   "status": "Active",
-   "price": 17.01,
-   "yield": 17.75,
-   "profit": [
-    578181.0,
-    539225.0,
-    251915.0
-   ],
-   "divYears": 4,
-   "reason": ""
-  },
-  {
    "symbol": "HCAR",
    "status": "Active",
-   "price": 205.26,
-   "yield": 3.74,
+   "price": 206.82,
+   "yield": 4.14,
    "profit": [
     3233703.0,
     2709141.0,
@@ -133,7 +107,7 @@
   {
    "symbol": "IPAK",
    "status": "Active",
-   "price": 30.5,
+   "price": 30.98,
    "yield": 5.59,
    "profit": [
     1317364.0,
@@ -143,22 +117,9 @@
    "reason": "New listing, paid every year since listing"
   },
   {
-   "symbol": "KOHTM",
-   "status": "Active",
-   "price": 89.47,
-   "yield": 1.63,
-   "profit": [
-    291946.0,
-    280766.0,
-    214117.0
-   ],
-   "divYears": 3,
-   "reason": ""
-  },
-  {
    "symbol": "LUCK",
    "status": "Active",
-   "price": 443.04,
+   "price": 421.05,
    "yield": 1.2,
    "profit": [
     46629367.0,
@@ -169,22 +130,9 @@
    "reason": ""
   },
   {
-   "symbol": "NATF",
-   "status": "Active",
-   "price": 337.93,
-   "yield": 3.51,
-   "profit": [
-    5654889.0,
-    3181400.0,
-    1268568.0
-   ],
-   "divYears": 17,
-   "reason": ""
-  },
-  {
    "symbol": "NICL",
    "status": "Active",
-   "price": 271.01,
+   "price": 274.72,
    "yield": 1.89,
    "profit": [
     2393050.0,
@@ -197,7 +145,7 @@
   {
    "symbol": "PSX",
    "status": "Active",
-   "price": 42.83,
+   "price": 43.53,
    "yield": 2.15,
    "profit": [
     2241275.0,
@@ -210,7 +158,7 @@
   {
    "symbol": "SAZEW",
    "status": "Active",
-   "price": 1486.81,
+   "price": 1434.38,
    "yield": 3.51,
    "profit": [
     23604643.0,
@@ -223,7 +171,7 @@
   {
    "symbol": "UBL",
    "status": "Active",
-   "price": 433.72,
+   "price": 424.99,
    "yield": 7.6,
    "profit": [
     128008847.0,
@@ -234,9 +182,45 @@
    "reason": ""
   },
   {
+   "symbol": "BERG",
+   "status": "Dropped",
+   "price": 104.75,
+   "yield": 4.19,
+   "profit": [],
+   "divYears": null,
+   "reason": "Left the liquidity or dividend pool"
+  },
+  {
+   "symbol": "GRR",
+   "status": "Dropped",
+   "price": 16.98,
+   "yield": 17.75,
+   "profit": [],
+   "divYears": null,
+   "reason": "Left the liquidity or dividend pool"
+  },
+  {
+   "symbol": "KOHTM",
+   "status": "Dropped",
+   "price": 91.14,
+   "yield": 1.63,
+   "profit": [],
+   "divYears": null,
+   "reason": "Left the liquidity or dividend pool"
+  },
+  {
+   "symbol": "NATF",
+   "status": "Dropped",
+   "price": 333.71,
+   "yield": 3.51,
+   "profit": [],
+   "divYears": null,
+   "reason": "Left the liquidity or dividend pool"
+  },
+  {
    "symbol": "ZAL",
-   "status": "Active",
-   "price": 33.06,
+   "status": "Dropped",
+   "price": 29.87,
    "yield": 2.33,
    "profit": [
     1379010.0,
@@ -244,16 +228,7 @@
     292811.0
    ],
    "divYears": 2,
-   "reason": "New listing, paid every year since listing"
-  },
-  {
-   "symbol": "CPHL",
-   "status": "Dropped",
-   "price": 63.42,
-   "yield": 0.0,
-   "profit": [],
-   "divYears": null,
-   "reason": "Left the liquidity or dividend pool"
+   "reason": "Dividend record under 3 years"
   }
  ]
 }
