@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T23:58:06Z",
+ "updated": "2026-12-01T22:54:32Z",
  "days": 90,
  "rows": [
   {
@@ -98,102 +98,6 @@
       "Results"
      ],
      "doc": "282482"
-    }
-   ]
-  },
-  {
-   "symbol": "KOHTM",
-   "quarter": {
-    "label": "Q1 2027",
-    "pat": 134693.0,
-    "prev": 114888.0,
-    "change": 17.2
-   },
-   "flagged": 9,
-   "items": [
-    {
-     "date": "2026-11-16",
-     "title": "General Meetings / Briefing Sessions",
-     "flags": [
-      "Meeting"
-     ],
-     "doc": "289287"
-    },
-    {
-     "date": "2026-11-16",
-     "title": "Notice of Corporate Briefing Session",
-     "flags": [],
-     "doc": "289240"
-    },
-    {
-     "date": "2026-11-13",
-     "title": "Notice of Corporate Briefing Session REVOKED",
-     "flags": [],
-     "doc": ""
-    },
-    {
-     "date": "2026-11-05",
-     "title": "Credit of Final Cash Dividend",
-     "flags": [
-      "Dividend"
-     ],
-     "doc": ""
-    },
-    {
-     "date": "2026-10-29",
-     "title": "Financial Results for the Quarter Ended 30.09.2026",
-     "flags": [
-      "Results"
-     ],
-     "doc": "287590"
-    },
-    {
-     "date": "2026-10-27",
-     "title": "Resolutions Passed in Annual General Meeting",
-     "flags": [
-      "Meeting"
-     ],
-     "doc": "286993"
-    },
-    {
-     "date": "2026-10-22",
-     "title": "Board Meeting",
-     "flags": [
-      "Board meeting"
-     ],
-     "doc": ""
-    },
-    {
-     "date": "2026-10-21",
-     "title": "Unusual Movement in price of the shares of Kohat Textile Mills Ltd.",
-     "flags": [
-      "Material"
-     ],
-     "doc": "286310"
-    },
-    {
-     "date": "2026-10-05",
-     "title": "Notice of Annual General Meeting",
-     "flags": [
-      "Meeting"
-     ],
-     "doc": "284445"
-    },
-    {
-     "date": "2026-10-01",
-     "title": "Financial Results for the Year Ended 30.06.2026",
-     "flags": [
-      "Results"
-     ],
-     "doc": "284035"
-    },
-    {
-     "date": "2026-09-23",
-     "title": "Board Meeting",
-     "flags": [
-      "Board meeting"
-     ],
-     "doc": ""
     }
    ]
   },
@@ -364,106 +268,6 @@
    ]
   },
   {
-   "symbol": "BERG",
-   "quarter": {
-    "label": "Q1 2027",
-    "pat": 67366.0,
-    "prev": 69299.0,
-    "change": -2.8
-   },
-   "flagged": 8,
-   "items": [
-    {
-     "date": "2026-11-23",
-     "title": "Video Recording Of Corporate Briefing Session 2026",
-     "flags": [],
-     "doc": ""
-    },
-    {
-     "date": "2026-11-13",
-     "title": "Notice of Corporate Briefing Session",
-     "flags": [],
-     "doc": "289194"
-    },
-    {
-     "date": "2026-11-04",
-     "title": "Credit Of Final Cash Dividend",
-     "flags": [
-      "Dividend"
-     ],
-     "doc": "288564"
-    },
-    {
-     "date": "2026-10-30",
-     "title": "APPOINTMENT OF CHAIRMAN AND CHIEF EXECUTIVE OFFICER OF THE COMPANY",
-     "flags": [
-      "Management"
-     ],
-     "doc": "288241"
-    },
-    {
-     "date": "2026-10-30",
-     "title": "Financial Result for the Quarter Ended 30 September 2026",
-     "flags": [],
-     "doc": "288021"
-    },
-    {
-     "date": "2026-10-23",
-     "title": "Board Meetings",
-     "flags": [
-      "Board meeting"
-     ],
-     "doc": "286686"
-    },
-    {
-     "date": "2026-10-23",
-     "title": "Extracts of Annual General Meeting",
-     "flags": [
-      "Meeting"
-     ],
-     "doc": "286683"
-    },
-    {
-     "date": "2026-10-20",
-     "title": "WITHDRAWAL OF CANDIDATE FROM ELECTION OF DIRECTORS",
-     "flags": [],
-     "doc": "286080"
-    },
-    {
-     "date": "2026-10-16",
-     "title": "Notice under section 159 (4) and postal ballot paper for the annual general meeting (AGM) scheduled to be held on october 23, 2026.",
-     "flags": [
-      "Meeting"
-     ],
-     "doc": "285843"
-    },
-    {
-     "date": "2026-10-02",
-     "title": "Notice of Annual General Meeting",
-     "flags": [
-      "Meeting"
-     ],
-     "doc": "284222"
-    },
-    {
-     "date": "2026-09-23",
-     "title": "Financial Results for the Year Ended 2026-06-30",
-     "flags": [
-      "Results"
-     ],
-     "doc": "283310"
-    },
-    {
-     "date": "2026-09-15",
-     "title": "Board Meeting",
-     "flags": [
-      "Board meeting"
-     ],
-     "doc": "282733"
-    }
-   ]
-  },
-  {
    "symbol": "FFC",
    "quarter": {
     "label": "Q3 2026",
@@ -622,92 +426,6 @@
    ]
   },
   {
-   "symbol": "NATF",
-   "quarter": {
-    "label": "Q1 2027",
-    "pat": 916361.0,
-    "prev": 1046797.0,
-    "change": -12.5
-   },
-   "flagged": 7,
-   "items": [
-    {
-     "date": "2026-11-27",
-     "title": "Submission of Mandatory Shariah Disclosure",
-     "flags": [],
-     "doc": "290271"
-    },
-    {
-     "date": "2026-11-27",
-     "title": "Notice of Closure of Share Transfer Books For Change of Face Value",
-     "flags": [],
-     "doc": "290260"
-    },
-    {
-     "date": "2026-11-27",
-     "title": "BOOK CLOSURE OF SUBDIVISION OF SHARES - NATIONAL FOODS LIMITED",
-     "flags": [
-      "Dividend"
-     ],
-     "doc": "290210"
-    },
-    {
-     "date": "2026-11-23",
-     "title": "Disclosure of Interest by a Director CEO, or Executive of a listed company and their Spouses and the Substantial Shareholders u/c 5.6.1.(d) of PSX Regulations",
-     "flags": [
-      "Insider"
-     ],
-     "doc": "289729"
-    },
-    {
-     "date": "2026-10-28",
-     "title": "General Meetings / Briefing Sessions",
-     "flags": [
-      "Meeting"
-     ],
-     "doc": "287412"
-    },
-    {
-     "date": "2026-10-27",
-     "title": "General Meetings / Briefing Sessions",
-     "flags": [
-      "Meeting"
-     ],
-     "doc": "286992"
-    },
-    {
-     "date": "2026-10-26",
-     "title": "Financial Results for the Quarter Ended September 30, 2026",
-     "flags": [
-      "Results"
-     ],
-     "doc": "286926"
-    },
-    {
-     "date": "2026-10-23",
-     "title": "CORPORATE BRIEFING SESSION FOR THE YEAR ENDED JUNE 30, 2026",
-     "flags": [],
-     "doc": "286650"
-    },
-    {
-     "date": "2026-10-16",
-     "title": "BOARD MEETING",
-     "flags": [
-      "Board meeting"
-     ],
-     "doc": "285846"
-    },
-    {
-     "date": "2026-09-18",
-     "title": "Financial Results for the Year Ended June 30, 2026",
-     "flags": [
-      "Results"
-     ],
-     "doc": "282980"
-    }
-   ]
-  },
-  {
    "symbol": "UBL",
    "quarter": {
     "label": "Q3 2026",
@@ -852,6 +570,12 @@
    "flagged": 6,
    "items": [
     {
+     "date": "2026-12-01",
+     "title": "Mandatory Shariah Disclosure for the Year Ended 30 June 2026",
+     "flags": [],
+     "doc": "290461"
+    },
+    {
      "date": "2026-11-27",
      "title": "Mandatory Shariah Disclosure for the Year Ended 30 June 2026",
      "flags": [],
@@ -970,84 +694,6 @@
       "Meeting"
      ],
      "doc": "282229"
-    }
-   ]
-  },
-  {
-   "symbol": "ZAL",
-   "quarter": {
-    "label": "Q1 2027",
-    "pat": 551273.0,
-    "prev": 558177.0,
-    "change": -1.2
-   },
-   "flagged": 6,
-   "items": [
-    {
-     "date": "2026-11-30",
-     "title": "Submission of Auditor Certificate Regarding Subscription of Right Shares by Directors and Substantial Shareholders",
-     "flags": [
-      "Corporate action"
-     ],
-     "doc": "290384"
-    },
-    {
-     "date": "2026-11-27",
-     "title": "Right Share Subscription Amount By Director and Substantial Sharholders",
-     "flags": [],
-     "doc": ""
-    },
-    {
-     "date": "2026-11-26",
-     "title": "Credit of Unpaid Rights in CDS and Intimation to Shareholders",
-     "flags": [],
-     "doc": "290117"
-    },
-    {
-     "date": "2026-11-26",
-     "title": "ZAL | Zarea Limited -CDC Notice",
-     "flags": [],
-     "doc": ""
-    },
-    {
-     "date": "2026-10-30",
-     "title": "Financial Results for the Quarter Ended 30 September 2026",
-     "flags": [
-      "Results"
-     ],
-     "doc": "288274"
-    },
-    {
-     "date": "2026-10-23",
-     "title": "Board Meeting",
-     "flags": [
-      "Board meeting"
-     ],
-     "doc": ""
-    },
-    {
-     "date": "2026-10-07",
-     "title": "Notice of Annual General Meeting",
-     "flags": [
-      "Meeting"
-     ],
-     "doc": "285223"
-    },
-    {
-     "date": "2026-09-30",
-     "title": "Financial Results for the Year Ended June 30, 2026.",
-     "flags": [
-      "Results"
-     ],
-     "doc": "284004"
-    },
-    {
-     "date": "2026-09-23",
-     "title": "Board Meeting",
-     "flags": [
-      "Board meeting"
-     ],
-     "doc": "283303"
     }
    ]
   },
@@ -1254,54 +900,6 @@
       "Dividend"
      ],
      "doc": ""
-    }
-   ]
-  },
-  {
-   "symbol": "GRR",
-   "quarter": {
-    "label": "Q1 2027",
-    "pat": 229974.0,
-    "prev": 178349.0,
-    "change": 28.9
-   },
-   "flagged": 3,
-   "items": [
-    {
-     "date": "2026-11-26",
-     "title": "Corporate Briefing Session Presentation 2026",
-     "flags": [],
-     "doc": "290024"
-    },
-    {
-     "date": "2026-11-24",
-     "title": "Corporate Briefing Session of Globe Residency REIT - 2026",
-     "flags": [],
-     "doc": "289903"
-    },
-    {
-     "date": "2026-10-30",
-     "title": "Financial Results of Globe Residency REIT For The Quarter Ended 30th September 2026",
-     "flags": [
-      "Results"
-     ],
-     "doc": "288234"
-    },
-    {
-     "date": "2026-10-23",
-     "title": "Board Meeting / Closed Period",
-     "flags": [
-      "Board meeting"
-     ],
-     "doc": "286745"
-    },
-    {
-     "date": "2026-10-16",
-     "title": "Credit of Final Cash Dividend",
-     "flags": [
-      "Dividend"
-     ],
-     "doc": "285913"
     }
    ]
   }
