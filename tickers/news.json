@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T22:54:32Z",
+ "updated": "2026-12-02T08:35:51Z",
  "days": 90,
  "rows": [
   {
@@ -351,7 +351,7 @@
     "prev": 182613.0,
     "change": 15.6
    },
-   "flagged": 8,
+   "flagged": 7,
    "items": [
     {
      "date": "2026-11-13",
@@ -414,14 +414,6 @@
       "Results"
      ],
      "doc": "282487"
-    },
-    {
-     "date": "2026-09-02",
-     "title": "Board Meeting - Annual",
-     "flags": [
-      "Board meeting"
-     ],
-     "doc": "282137"
     }
    ]
   },
