@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T04:02:56Z",
+ "updated": "2026-12-03T13:11:34Z",
  "days": 90,
  "rows": [
   {
@@ -336,6 +336,82 @@
    ]
   },
   {
+   "symbol": "UBL",
+   "quarter": {
+    "label": "Q3 2026",
+    "pat": 30218818.0,
+    "prev": 34702768.0,
+    "change": -12.9
+   },
+   "flagged": 8,
+   "items": [
+    {
+     "date": "2026-12-03",
+     "title": "EMERGENT BOARD MEETING OF UNITED BANK LIMITED",
+     "flags": [
+      "Board meeting"
+     ],
+     "doc": "290553"
+    },
+    {
+     "date": "2026-12-03",
+     "title": "DISCLOSURE OF MATERIAL INFORMATION",
+     "flags": [
+      "Material"
+     ],
+     "doc": "290521"
+    },
+    {
+     "date": "2026-11-06",
+     "title": "Disclosure of Interest by a Director CEO, or Executive of a listed company and their Spouses and the Substantial Shareholders u/c 5.6.1.(d) of PSX Regulations",
+     "flags": [
+      "Insider"
+     ],
+     "doc": ""
+    },
+    {
+     "date": "2026-10-27",
+     "title": "Credit of Third Interim Cash Dividend (D-67)",
+     "flags": [
+      "Dividend"
+     ],
+     "doc": "287112"
+    },
+    {
+     "date": "2026-10-21",
+     "title": "Disclosure of Interest by a Director CEO, or Executive of a listed company and their Spouses and the Substantial Shareholders u/c 5.6.1.(d) of PSX Regulations",
+     "flags": [
+      "Insider"
+     ],
+     "doc": ""
+    },
+    {
+     "date": "2026-10-16",
+     "title": "Financial Results for the Quarter ended 30 September 2026",
+     "flags": [
+      "Results"
+     ],
+     "doc": "285852"
+    },
+    {
+     "date": "2026-10-07",
+     "title": "Board Meeting of United Bank Limited (UBL)",
+     "flags": [
+      "Board meeting"
+     ],
+     "doc": "285150"
+    },
+    {
+     "date": "2026-10-06",
+     "title": "Disclosure of Interest by a Director CEO, or Executive of a listed company and their Spouses and the Substantial Shareholders u/c 5.6.1.(d) of PSX Regulations",
+     "flags": [
+      "Insider"
+     ],
+     "doc": ""
+    }
+   ]
+  },
+  {
    "symbol": "IPAK",
    "quarter": {
     "label": "Q1 2027",
@@ -406,74 +482,6 @@
       "Results"
      ],
      "doc": "282487"
-    }
-   ]
-  },
-  {
-   "symbol": "UBL",
-   "quarter": {
-    "label": "Q3 2026",
-    "pat": 30218818.0,
-    "prev": 34702768.0,
-    "change": -12.9
-   },
-   "flagged": 7,
-   "items": [
-    {
-     "date": "2026-12-03",
-     "title": "DISCLOSURE OF MATERIAL INFORMATION",
-     "flags": [
-      "Material"
-     ],
-     "doc": "290521"
-    },
-    {
-     "date": "2026-11-06",
-     "title": "Disclosure of Interest by a Director CEO, or Executive of a listed company and their Spouses and the Substantial Shareholders u/c 5.6.1.(d) of PSX Regulations",
-     "flags": [
-      "Insider"
-     ],
-     "doc": ""
-    },
-    {
-     "date": "2026-10-27",
-     "title": "Credit of Third Interim Cash Dividend (D-67)",
-     "flags": [
-      "Dividend"
-     ],
-     "doc": "287112"
-    },
-    {
-     "date": "2026-10-21",
-     "title": "Disclosure of Interest by a Director CEO, or Executive of a listed company and their Spouses and the Substantial Shareholders u/c 5.6.1.(d) of PSX Regulations",
-     "flags": [
-      "Insider"
-     ],
-     "doc": ""
-    },
-    {
-     "date": "2026-10-16",
-     "title": "Financial Results for the Quarter ended 30 September 2026",
-     "flags": [
-      "Results"
-     ],
-     "doc": "285852"
-    },
-    {
-     "date": "2026-10-07",
-     "title": "Board Meeting of United Bank Limited (UBL)",
-     "flags": [
-      "Board meeting"
-     ],
-     "doc": "285150"
-    },
-    {
-     "date": "2026-10-06",
-     "title": "Disclosure of Interest by a Director CEO, or Executive of a listed company and their Spouses and the Substantial Shareholders u/c 5.6.1.(d) of PSX Regulations",
-     "flags": [
-      "Insider"
-     ],
-     "doc": ""
     }
    ]
   },
