@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T05:24:28Z",
+ "updated": "2026-12-04T14:02:13Z",
  "days": 90,
  "rows": [
   {
@@ -336,82 +336,6 @@
    ]
   },
   {
-   "symbol": "UBL",
-   "quarter": {
-    "label": "Q3 2026",
-    "pat": 30218818.0,
-    "prev": 34702768.0,
-    "change": -12.9
-   },
-   "flagged": 8,
-   "items": [
-    {
-     "date": "2026-12-03",
-     "title": "EMERGENT BOARD MEETING OF UNITED BANK LIMITED",
-     "flags": [
-      "Board meeting"
-     ],
-     "doc": "290553"
-    },
-    {
-     "date": "2026-12-03",
-     "title": "DISCLOSURE OF MATERIAL INFORMATION",
-     "flags": [
-      "Material"
-     ],
-     "doc": "290521"
-    },
-    {
-     "date": "2026-11-06",
-     "title": "Disclosure of Interest by a Director CEO, or Executive of a listed company and their Spouses and the Substantial Shareholders u/c 5.6.1.(d) of PSX Regulations",
-     "flags": [
-      "Insider"
-     ],
-     "doc": ""
-    },
-    {
-     "date": "2026-10-27",
-     "title": "Credit of Third Interim Cash Dividend (D-67)",
-     "flags": [
-      "Dividend"
-     ],
-     "doc": "287112"
-    },
-    {
-     "date": "2026-10-21",
-     "title": "Disclosure of Interest by a Director CEO, or Executive of a listed company and their Spouses and the Substantial Shareholders u/c 5.6.1.(d) of PSX Regulations",
-     "flags": [
-      "Insider"
-     ],
-     "doc": ""
-    },
-    {
-     "date": "2026-10-16",
-     "title": "Financial Results for the Quarter ended 30 September 2026",
-     "flags": [
-      "Results"
-     ],
-     "doc": "285852"
-    },
-    {
-     "date": "2026-10-07",
-     "title": "Board Meeting of United Bank Limited (UBL)",
-     "flags": [
-      "Board meeting"
-     ],
-     "doc": "285150"
-    },
-    {
-     "date": "2026-10-06",
-     "title": "Disclosure of Interest by a Director CEO, or Executive of a listed company and their Spouses and the Substantial Shareholders u/c 5.6.1.(d) of PSX Regulations",
-     "flags": [
-      "Insider"
-     ],
-     "doc": ""
-    }
-   ]
-  },
-  {
    "symbol": "IPAK",
    "quarter": {
     "label": "Q1 2027",
@@ -482,6 +406,80 @@
       "Results"
      ],
      "doc": "282487"
+    }
+   ]
+  },
+  {
+   "symbol": "UBL",
+   "quarter": {
+    "label": "Q3 2026",
+    "pat": 30218818.0,
+    "prev": 34702768.0,
+    "change": -12.9
+   },
+   "flagged": 7,
+   "items": [
+    {
+     "date": "2026-12-04",
+     "title": "UPDATE ON UBL UAE BRANCHES",
+     "flags": [],
+     "doc": "290610"
+    },
+    {
+     "date": "2026-12-03",
+     "title": "EMERGENT BOARD MEETING OF UNITED BANK LIMITED",
+     "flags": [
+      "Board meeting"
+     ],
+     "doc": "290553"
+    },
+    {
+     "date": "2026-12-03",
+     "title": "DISCLOSURE OF MATERIAL INFORMATION",
+     "flags": [
+      "Material"
+     ],
+     "doc": "290521"
+    },
+    {
+     "date": "2026-11-06",
+     "title": "Disclosure of Interest by a Director CEO, or Executive of a listed company and their Spouses and the Substantial Shareholders u/c 5.6.1.(d) of PSX Regulations",
+     "flags": [
+      "Insider"
+     ],
+     "doc": ""
+    },
+    {
+     "date": "2026-10-27",
+     "title": "Credit of Third Interim Cash Dividend (D-67)",
+     "flags": [
+      "Dividend"
+     ],
+     "doc": "287112"
+    },
+    {
+     "date": "2026-10-21",
+     "title": "Disclosure of Interest by a Director CEO, or Executive of a listed company and their Spouses and the Substantial Shareholders u/c 5.6.1.(d) of PSX Regulations",
+     "flags": [
+      "Insider"
+     ],
+     "doc": ""
+    },
+    {
+     "date": "2026-10-16",
+     "title": "Financial Results for the Quarter ended 30 September 2026",
+     "flags": [
+      "Results"
+     ],
+     "doc": "285852"
+    },
+    {
+     "date": "2026-10-07",
+     "title": "Board Meeting of United Bank Limited (UBL)",
+     "flags": [
+      "Board meeting"
+     ],
+     "doc": "285150"
     }
    ]
   },
@@ -624,70 +622,6 @@
    ]
   },
   {
-   "symbol": "BOP",
-   "quarter": {
-    "label": "Q3 2026",
-    "pat": 4997190.0,
-    "prev": 5145137.0,
-    "change": -2.9
-   },
-   "flagged": 5,
-   "items": [
-    {
-     "date": "2026-12-04",
-     "title": "NOTICE OF BOOK CLOSURE OF BOP ADT-1 CAPITAL TFC-2022 TERM FINANCE CERTIFICATE (PERPETUAL) SECURITY SYMBOL BOPTFC2",
-     "flags": [
-      "Dividend"
-     ],
-     "doc": "290598"
-    },
-    {
-     "date": "2026-11-20",
-     "title": "ISSUANCE OF SHARES TO GOVERNMENT OF THE PUNJAB (GoPb), FIRST TRANCHE",
-     "flags": [],
-     "doc": "289553"
-    },
-    {
-     "date": "2026-11-17",
-     "title": "RECEIPT OF FIRST TRANCHE - EQUITY INJECTION BY GOVERNMENT OF THE PUNJAB (GoPb)",
-     "flags": [
-      "Corporate action"
-     ],
-     "doc": "289341"
-    },
-    {
-     "date": "2026-11-16",
-     "title": "EXTENSION IN TENURE OF MR. ZAFAR MASUD, PRESIDENT & CEO, THE BANK OF PUNJAB",
-     "flags": [],
-     "doc": "289305"
-    },
-    {
-     "date": "2026-10-30",
-     "title": "Receipt of Regulatory Approvals for Phased Equity Injection by Government of Punjab (GoPb)",
-     "flags": [
-      "Corporate action"
-     ],
-     "doc": "288277"
-    },
-    {
-     "date": "2026-10-26",
-     "title": "FINANCIAL RESULTS FOR THE QUARTER ENDED 2026-09-30",
-     "flags": [
-      "Results"
-     ],
-     "doc": "286909"
-    },
-    {
-     "date": "2026-10-16",
-     "title": "Board Meeting",
-     "flags": [
-      "Board meeting"
-     ],
-     "doc": "285845"
-    }
-   ]
-  },
-  {
    "symbol": "LUCK",
    "quarter": {
     "label": "Q1 2027",
@@ -806,6 +740,62 @@
       "Meeting"
      ],
      "doc": "282571"
+    }
+   ]
+  },
+  {
+   "symbol": "BOP",
+   "quarter": {
+    "label": "Q3 2026",
+    "pat": 4997190.0,
+    "prev": 5145137.0,
+    "change": -2.9
+   },
+   "flagged": 4,
+   "items": [
+    {
+     "date": "2026-12-04",
+     "title": "NOTICE OF BOOK CLOSURE OF BOP ADT-1 CAPITAL TFC-2022 TERM FINANCE CERTIFICATE (PERPETUAL) SECURITY SYMBOL BOPTFC2",
+     "flags": [
+      "Dividend"
+     ],
+     "doc": "290598"
+    },
+    {
+     "date": "2026-11-20",
+     "title": "ISSUANCE OF SHARES TO GOVERNMENT OF THE PUNJAB (GoPb), FIRST TRANCHE",
+     "flags": [],
+     "doc": "289553"
+    },
+    {
+     "date": "2026-11-17",
+     "title": "RECEIPT OF FIRST TRANCHE - EQUITY INJECTION BY GOVERNMENT OF THE PUNJAB (GoPb)",
+     "flags": [
+      "Corporate action"
+     ],
+     "doc": "289341"
+    },
+    {
+     "date": "2026-11-16",
+     "title": "EXTENSION IN TENURE OF MR. ZAFAR MASUD, PRESIDENT & CEO, THE BANK OF PUNJAB",
+     "flags": [],
+     "doc": "289305"
+    },
+    {
+     "date": "2026-10-26",
+     "title": "FINANCIAL RESULTS FOR THE QUARTER ENDED 2026-09-30",
+     "flags": [
+      "Results"
+     ],
+     "doc": "286909"
+    },
+    {
+     "date": "2026-10-16",
+     "title": "Board Meeting",
+     "flags": [
+      "Board meeting"
+     ],
+     "doc": "285845"
     }
    ]
   },
