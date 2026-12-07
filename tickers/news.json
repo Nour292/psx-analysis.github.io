@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T20:00:02Z",
+ "updated": "2026-12-07T15:51:31Z",
  "days": 90,
  "rows": [
   {
@@ -557,7 +557,7 @@
     "prev": 3286437.0,
     "change": 50.9
    },
-   "flagged": 6,
+   "flagged": 5,
    "items": [
     {
      "date": "2026-12-01",
@@ -610,14 +610,6 @@
       "Board meeting"
      ],
      "doc": "284522"
-    },
-    {
-     "date": "2026-09-07",
-     "title": "Notice of 34th Annual General Meeting",
-     "flags": [
-      "Meeting"
-     ],
-     "doc": "282315"
     }
    ]
   },
