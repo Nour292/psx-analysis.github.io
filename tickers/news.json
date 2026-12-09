@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T22:16:05Z",
+ "updated": "2026-12-09T18:07:06Z",
  "days": 90,
  "rows": [
   {
@@ -420,6 +420,14 @@
    "flagged": 7,
    "items": [
     {
+     "date": "2026-12-09",
+     "title": "DISCLOSURE OF MATERIAL INFORMATION",
+     "flags": [
+      "Material"
+     ],
+     "doc": "290792"
+    },
+    {
      "date": "2026-12-04",
      "title": "UPDATE ON UBL UAE BRANCHES",
      "flags": [],
@@ -456,14 +464,6 @@
       "Dividend"
      ],
      "doc": "287112"
-    },
-    {
-     "date": "2026-10-21",
-     "title": "Disclosure of Interest by a Director CEO, or Executive of a listed company and their Spouses and the Substantial Shareholders u/c 5.6.1.(d) of PSX Regulations",
-     "flags": [
-      "Insider"
-     ],
-     "doc": ""
     },
     {
      "date": "2026-10-16",
