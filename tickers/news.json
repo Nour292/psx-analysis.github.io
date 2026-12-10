@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T01:22:23Z",
+ "updated": "2026-12-10T19:56:38Z",
  "days": 90,
  "rows": [
   {
@@ -335,8 +335,17 @@
     "prev": 34702768.0,
     "change": -12.9
    },
-   "flagged": 7,
+   "flagged": 8,
    "items": [
+    {
+     "date": "2026-12-10",
+     "title": "Board Meeting Other Than Financial Results",
+     "flags": [
+      "Results",
+      "Board meeting"
+     ],
+     "doc": "290886"
+    },
     {
      "date": "2026-12-09",
      "title": "DISCLOSURE OF MATERIAL INFORMATION",
@@ -398,6 +407,74 @@
       "Board meeting"
      ],
      "doc": "285150"
+    }
+   ]
+  },
+  {
+   "symbol": "IPAK",
+   "quarter": {
+    "label": "Q1 2027",
+    "pat": 211101.0,
+    "prev": 182613.0,
+    "change": 15.6
+   },
+   "flagged": 7,
+   "items": [
+    {
+     "date": "2026-12-10",
+     "title": "Material Information",
+     "flags": [
+      "Material"
+     ],
+     "doc": "290874"
+    },
+    {
+     "date": "2026-11-13",
+     "title": "Disclosure of Interest by a Director CEO, or Executive of a listed company and their Spouses and the Substantial Shareholders u/c 5.6.1.(d) of PSX Regulations",
+     "flags": [
+      "Insider"
+     ],
+     "doc": ""
+    },
+    {
+     "date": "2026-11-12",
+     "title": "Disclosure of Interest by a Director CEO, or Executive of a listed company and their Spouses and the Substantial Shareholders u/c 5.6.1.(d) of PSX Regulations",
+     "flags": [
+      "Insider"
+     ],
+     "doc": ""
+    },
+    {
+     "date": "2026-11-06",
+     "title": "Credit of final cash dividend for the year ended June 30, 2026",
+     "flags": [
+      "Dividend"
+     ],
+     "doc": "288742"
+    },
+    {
+     "date": "2026-10-27",
+     "title": "Financial Results for the First Quarter Ended 30 September 2026",
+     "flags": [
+      "Results"
+     ],
+     "doc": "287027"
+    },
+    {
+     "date": "2026-10-19",
+     "title": "Board Meeting for the First Quarter ended 30th September 2026",
+     "flags": [
+      "Board meeting"
+     ],
+     "doc": "285947"
+    },
+    {
+     "date": "2026-10-02",
+     "title": "Notice of Annual General Meeting (Pre-Publication)",
+     "flags": [
+      "Meeting"
+     ],
+     "doc": "284243"
     }
    ]
   },
@@ -464,72 +541,6 @@
       "Board meeting"
      ],
      "doc": "283202"
-    }
-   ]
-  },
-  {
-   "symbol": "IPAK",
-   "quarter": {
-    "label": "Q1 2027",
-    "pat": 211101.0,
-    "prev": 182613.0,
-    "change": 15.6
-   },
-   "flagged": 6,
-   "items": [
-    {
-     "date": "2026-11-13",
-     "title": "Disclosure of Interest by a Director CEO, or Executive of a listed company and their Spouses and the Substantial Shareholders u/c 5.6.1.(d) of PSX Regulations",
-     "flags": [
-      "Insider"
-     ],
-     "doc": ""
-    },
-    {
-     "date": "2026-11-12",
-     "title": "Disclosure of Interest by a Director CEO, or Executive of a listed company and their Spouses and the Substantial Shareholders u/c 5.6.1.(d) of PSX Regulations",
-     "flags": [
-      "Insider"
-     ],
-     "doc": ""
-    },
-    {
-     "date": "2026-11-11",
-     "title": "Notice of Corporate Briefing Session 2026",
-     "flags": [],
-     "doc": "289021"
-    },
-    {
-     "date": "2026-11-06",
-     "title": "Credit of final cash dividend for the year ended June 30, 2026",
-     "flags": [
-      "Dividend"
-     ],
-     "doc": "288742"
-    },
-    {
-     "date": "2026-10-27",
-     "title": "Financial Results for the First Quarter Ended 30 September 2026",
-     "flags": [
-      "Results"
-     ],
-     "doc": "287027"
-    },
-    {
-     "date": "2026-10-19",
-     "title": "Board Meeting for the First Quarter ended 30th September 2026",
-     "flags": [
-      "Board meeting"
-     ],
-     "doc": "285947"
-    },
-    {
-     "date": "2026-10-02",
-     "title": "Notice of Annual General Meeting (Pre-Publication)",
-     "flags": [
-      "Meeting"
-     ],
-     "doc": "284243"
     }
    ]
   },
