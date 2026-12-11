@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T19:56:38Z",
+ "updated": "2026-12-11T04:15:55Z",
  "days": 90,
  "rows": [
   {
@@ -667,70 +667,6 @@
    ]
   },
   {
-   "symbol": "PSX",
-   "quarter": {
-    "label": "Q1 2027",
-    "pat": 558068.0,
-    "prev": 696391.0,
-    "change": -19.9
-   },
-   "flagged": 5,
-   "items": [
-    {
-     "date": "2026-10-30",
-     "title": "Notice of Corporate Briefing Session 2026",
-     "flags": [],
-     "doc": "288202"
-    },
-    {
-     "date": "2026-10-28",
-     "title": "Financial Results for the Quarter Ended September 30, 2026",
-     "flags": [
-      "Results"
-     ],
-     "doc": "287134"
-    },
-    {
-     "date": "2026-10-27",
-     "title": "Board Meeting In Progress",
-     "flags": [
-      "Board meeting"
-     ],
-     "doc": "287103"
-    },
-    {
-     "date": "2026-10-20",
-     "title": "Notice of Board Meeting",
-     "flags": [
-      "Board meeting"
-     ],
-     "doc": "286116"
-    },
-    {
-     "date": "2026-10-14",
-     "title": "Payment of Final Cash Dividend",
-     "flags": [
-      "Dividend"
-     ],
-     "doc": "285656"
-    },
-    {
-     "date": "2026-09-30",
-     "title": "Submission of Mandatory Shariah Disclosures",
-     "flags": [],
-     "doc": "283952"
-    },
-    {
-     "date": "2026-09-11",
-     "title": "Notice of 79th Annual General Meeting",
-     "flags": [
-      "Meeting"
-     ],
-     "doc": "282571"
-    }
-   ]
-  },
-  {
    "symbol": "BOP",
    "quarter": {
     "label": "Q3 2026",
@@ -827,6 +763,62 @@
       "Material"
      ],
      "doc": "284160"
+    }
+   ]
+  },
+  {
+   "symbol": "PSX",
+   "quarter": {
+    "label": "Q1 2027",
+    "pat": 558068.0,
+    "prev": 696391.0,
+    "change": -19.9
+   },
+   "flagged": 4,
+   "items": [
+    {
+     "date": "2026-10-30",
+     "title": "Notice of Corporate Briefing Session 2026",
+     "flags": [],
+     "doc": "288202"
+    },
+    {
+     "date": "2026-10-28",
+     "title": "Financial Results for the Quarter Ended September 30, 2026",
+     "flags": [
+      "Results"
+     ],
+     "doc": "287134"
+    },
+    {
+     "date": "2026-10-27",
+     "title": "Board Meeting In Progress",
+     "flags": [
+      "Board meeting"
+     ],
+     "doc": "287103"
+    },
+    {
+     "date": "2026-10-20",
+     "title": "Notice of Board Meeting",
+     "flags": [
+      "Board meeting"
+     ],
+     "doc": "286116"
+    },
+    {
+     "date": "2026-10-14",
+     "title": "Payment of Final Cash Dividend",
+     "flags": [
+      "Dividend"
+     ],
+     "doc": "285656"
+    },
+    {
+     "date": "2026-09-30",
+     "title": "Submission of Mandatory Shariah Disclosures",
+     "flags": [],
+     "doc": "283952"
     }
    ]
   },
