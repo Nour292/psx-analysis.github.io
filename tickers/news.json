@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T04:15:55Z",
+ "updated": "2026-12-11T21:08:12Z",
  "days": 90,
  "rows": [
   {
@@ -338,6 +338,14 @@
    "flagged": 8,
    "items": [
     {
+     "date": "2026-12-11",
+     "title": "Disclosure of Interest by a Director CEO, or Executive of a listed company and their Spouses and the Substantial Shareholders u/c 5.6.1.(d) of PSX Regulations",
+     "flags": [
+      "Insider"
+     ],
+     "doc": ""
+    },
+    {
      "date": "2026-12-10",
      "title": "Board Meeting Other Than Financial Results",
      "flags": [
@@ -383,14 +391,6 @@
       "Insider"
      ],
      "doc": ""
-    },
-    {
-     "date": "2026-10-27",
-     "title": "Credit of Third Interim Cash Dividend (D-67)",
-     "flags": [
-      "Dividend"
-     ],
-     "doc": "287112"
     },
     {
      "date": "2026-10-16",
