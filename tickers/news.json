@@ -1,95 +1,89 @@
 {
- "updated": "2026-12-12T04:41:33Z",
+ "updated": "2026-12-14T21:18:19Z",
  "days": 90,
  "rows": [
   {
-   "symbol": "NICL",
+   "symbol": "FFC",
    "quarter": {
-    "label": "Q1 2027",
-    "pat": 666268.0,
-    "prev": 503516.0,
-    "change": 32.3
+    "label": "Q3 2026",
+    "pat": 22318589.0,
+    "prev": 19184539.0,
+    "change": 16.3
    },
    "flagged": 9,
    "items": [
     {
-     "date": "2026-11-24",
-     "title": "DISCLOSURE UNDER LISTING COMPANIES (ACQUISITION OF VOTING SHARES AND TAKEOVERS) REGULATIONS, 2017",
+     "date": "2026-12-14",
+     "title": "Board Meeting Other Than Financial Results",
      "flags": [
-      "Corporate action"
+      "Results",
+      "Board meeting"
      ],
-     "doc": "289808"
+     "doc": "290972"
+    },
+    {
+     "date": "2026-12-04",
+     "title": "Disclosure of Interest by a Director CEO, or Executive of a listed company and their Spouses and the Substantial Shareholders u/c 5.6.1.(d) of PSX Regulations",
+     "flags": [
+      "Insider"
+     ],
+     "doc": ""
+    },
+    {
+     "date": "2026-11-30",
+     "title": "Appointment of Director",
+     "flags": [
+      "Management"
+     ],
+     "doc": "290377"
+    },
+    {
+     "date": "2026-11-17",
+     "title": "Dispatch of Interim Dividend Warrants",
+     "flags": [
+      "Dividend"
+     ],
+     "doc": "289365"
     },
     {
      "date": "2026-11-05",
-     "title": "Notice of Corporate Briefing Session - Revised Schedule",
-     "flags": [],
-     "doc": "288646"
+     "title": "General Meetings / Briefing Sessions",
+     "flags": [
+      "Meeting"
+     ],
+     "doc": ""
     },
     {
      "date": "2026-11-03",
-     "title": "Disclosure of Material Information In accordance to the section 96 and 131 of the Securities Act 2015 and Clause 5.6.1(a) of the Rule Book of the Pakistan Stock Exchange Limited, we hereby convey the following information: he Company (NICL) has received",
+     "title": "General Meetings / Briefing Sessions",
      "flags": [
-      "Material"
+      "Meeting"
      ],
-     "doc": "288511"
+     "doc": "288487"
     },
     {
      "date": "2026-11-02",
-     "title": "Disclosure of Material Information",
+     "title": "Disclosure of Interest by a Director CEO, or Executive of a listed company and their Spouses and the Substantial Shareholders u/c 5.6.1.(d) of PSX Regulations",
      "flags": [
-      "Material"
+      "Insider"
      ],
-     "doc": "288377"
+     "doc": ""
     },
     {
-     "date": "2026-10-20",
-     "title": "Un-audited Financial Results For The First Quarter Ended September 30, 2026",
+     "date": "2026-10-28",
+     "title": "Financial Results for the Quarter Ended 30 Sep 2026",
      "flags": [
       "Results"
      ],
-     "doc": "286161"
+     "doc": "287242"
     },
     {
-     "date": "2026-10-14",
-     "title": "Resolutions Passed in the NICL Annual General Meeting held on October 14, 2026",
-     "flags": [
-      "Meeting"
-     ],
-     "doc": "285673"
-    },
-    {
-     "date": "2026-10-13",
-     "title": "Board Meeting and Closed Period",
+     "date": "2026-10-21",
+     "title": "242nd Board of Directors Meeting",
      "flags": [
       "Board meeting"
      ],
-     "doc": "285538"
-    },
-    {
-     "date": "2026-10-13",
-     "title": "Board Meeting and Closed Period REVOKED",
-     "flags": [
-      "Board meeting"
-     ],
-     "doc": "285537"
-    },
-    {
-     "date": "2026-09-22",
-     "title": "Notice of Annual General Meeting - NICL",
-     "flags": [
-      "Meeting"
-     ],
-     "doc": "283145"
-    },
-    {
-     "date": "2026-09-14",
-     "title": "Rescheduling Of Annual General Meeting And Revised Book Closure Of NICL",
-     "flags": [
-      "Dividend",
-      "Meeting"
-     ],
-     "doc": "282612"
+     "doc": "286309"
     }
    ]
   },
@@ -170,78 +164,84 @@
    ]
   },
   {
-   "symbol": "FFC",
+   "symbol": "NICL",
    "quarter": {
-    "label": "Q3 2026",
-    "pat": 22318589.0,
-    "prev": 19184539.0,
-    "change": 16.3
+    "label": "Q1 2027",
+    "pat": 666268.0,
+    "prev": 503516.0,
+    "change": 32.3
    },
    "flagged": 8,
    "items": [
     {
-     "date": "2026-12-04",
-     "title": "Disclosure of Interest by a Director CEO, or Executive of a listed company and their Spouses and the Substantial Shareholders u/c 5.6.1.(d) of PSX Regulations",
+     "date": "2026-11-24",
+     "title": "DISCLOSURE UNDER LISTING COMPANIES (ACQUISITION OF VOTING SHARES AND TAKEOVERS) REGULATIONS, 2017",
      "flags": [
-      "Insider"
+      "Corporate action"
      ],
-     "doc": ""
-    },
-    {
-     "date": "2026-11-30",
-     "title": "Appointment of Director",
-     "flags": [
-      "Management"
-     ],
-     "doc": "290377"
-    },
-    {
-     "date": "2026-11-17",
-     "title": "Dispatch of Interim Dividend Warrants",
-     "flags": [
-      "Dividend"
-     ],
-     "doc": "289365"
+     "doc": "289808"
     },
     {
      "date": "2026-11-05",
-     "title": "General Meetings / Briefing Sessions",
-     "flags": [
-      "Meeting"
-     ],
-     "doc": ""
+     "title": "Notice of Corporate Briefing Session - Revised Schedule",
+     "flags": [],
+     "doc": "288646"
     },
     {
      "date": "2026-11-03",
-     "title": "General Meetings / Briefing Sessions",
+     "title": "Disclosure of Material Information In accordance to the section 96 and 131 of the Securities Act 2015 and Clause 5.6.1(a) of the Rule Book of the Pakistan Stock Exchange Limited, we hereby convey the following information: he Company (NICL) has received",
      "flags": [
-      "Meeting"
+      "Material"
      ],
-     "doc": "288487"
+     "doc": "288511"
     },
     {
      "date": "2026-11-02",
-     "title": "Disclosure of Interest by a Director CEO, or Executive of a listed company and their Spouses and the Substantial Shareholders u/c 5.6.1.(d) of PSX Regulations",
+     "title": "Disclosure of Material Information",
      "flags": [
-      "Insider"
+      "Material"
      ],
-     "doc": ""
+     "doc": "288377"
     },
     {
-     "date": "2026-10-28",
-     "title": "Financial Results for the Quarter Ended 30 Sep 2026",
+     "date": "2026-10-20",
+     "title": "Un-audited Financial Results For The First Quarter Ended September 30, 2026",
      "flags": [
       "Results"
      ],
-     "doc": "287242"
+     "doc": "286161"
     },
     {
-     "date": "2026-10-21",
-     "title": "242nd Board of Directors Meeting",
+     "date": "2026-10-14",
+     "title": "Resolutions Passed in the NICL Annual General Meeting held on October 14, 2026",
+     "flags": [
+      "Meeting"
+     ],
+     "doc": "285673"
+    },
+    {
+     "date": "2026-10-13",
+     "title": "Board Meeting and Closed Period",
      "flags": [
       "Board meeting"
      ],
-     "doc": "286309"
+     "doc": "285538"
+    },
+    {
+     "date": "2026-10-13",
+     "title": "Board Meeting and Closed Period REVOKED",
+     "flags": [
+      "Board meeting"
+     ],
+     "doc": "285537"
+    },
+    {
+     "date": "2026-09-22",
+     "title": "Notice of Annual General Meeting - NICL",
+     "flags": [
+      "Meeting"
+     ],
+     "doc": "283145"
     }
    ]
   },
@@ -421,6 +421,14 @@
    "flagged": 7,
    "items": [
     {
+     "date": "2026-12-14",
+     "title": "Disclosure of Interest by a Director CEO, or Executive of a listed company and their Spouses and the Substantial Shareholders u/c 5.6.1.(d) of PSX Regulations",
+     "flags": [
+      "Insider"
+     ],
+     "doc": ""
+    },
+    {
      "date": "2026-12-10",
      "title": "Material Information",
      "flags": [
@@ -430,14 +438,6 @@
     },
     {
      "date": "2026-11-13",
-     "title": "Disclosure of Interest by a Director CEO, or Executive of a listed company and their Spouses and the Substantial Shareholders u/c 5.6.1.(d) of PSX Regulations",
-     "flags": [
-      "Insider"
-     ],
-     "doc": ""
-    },
-    {
-     "date": "2026-11-12",
      "title": "Disclosure of Interest by a Director CEO, or Executive of a listed company and their Spouses and the Substantial Shareholders u/c 5.6.1.(d) of PSX Regulations",
      "flags": [
       "Insider"
@@ -677,6 +677,12 @@
    "flagged": 4,
    "items": [
     {
+     "date": "2026-12-14",
+     "title": "BOP | The Bank of Punjab Auditors Certificate",
+     "flags": [],
+     "doc": ""
+    },
+    {
      "date": "2026-12-04",
      "title": "NOTICE OF BOOK CLOSURE OF BOP ADT-1 CAPITAL TFC-2022 TERM FINANCE CERTIFICATE (PERPETUAL) SECURITY SYMBOL BOPTFC2",
      "flags": [
@@ -697,12 +703,6 @@
       "Corporate action"
      ],
      "doc": "289341"
-    },
-    {
-     "date": "2026-11-16",
-     "title": "EXTENSION IN TENURE OF MR. ZAFAR MASUD, PRESIDENT & CEO, THE BANK OF PUNJAB",
-     "flags": [],
-     "doc": "289305"
     },
     {
      "date": "2026-10-26",
