@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T04:58:27Z",
+ "updated": "2026-12-17T11:07:04Z",
  "days": 90,
  "rows": [
   {
@@ -174,6 +174,14 @@
    "flagged": 8,
    "items": [
     {
+     "date": "2026-12-17",
+     "title": "Notice of Closure of Share Transfer Books For Acquisition of Shares",
+     "flags": [
+      "Corporate action"
+     ],
+     "doc": "291162"
+    },
+    {
      "date": "2026-11-24",
      "title": "DISCLOSURE UNDER LISTING COMPANIES (ACQUISITION OF VOTING SHARES AND TAKEOVERS) REGULATIONS, 2017",
      "flags": [
@@ -194,14 +202,6 @@
       "Material"
      ],
      "doc": "288511"
-    },
-    {
-     "date": "2026-11-02",
-     "title": "Disclosure of Material Information",
-     "flags": [
-      "Material"
-     ],
-     "doc": "288377"
     },
     {
      "date": "2026-10-20",
@@ -609,6 +609,58 @@
    ]
   },
   {
+   "symbol": "HCAR",
+   "quarter": {
+    "label": "Q2 2027",
+    "pat": 1447889.0,
+    "prev": 742175.0,
+    "change": 95.1
+   },
+   "flagged": 5,
+   "items": [
+    {
+     "date": "2026-12-17",
+     "title": "Disclosure of Material Information",
+     "flags": [
+      "Material"
+     ],
+     "doc": "291229"
+    },
+    {
+     "date": "2026-11-25",
+     "title": "Financial Results for the Quarter Ended September 30, 2026 REVOKED",
+     "flags": [
+      "Results"
+     ],
+     "doc": "289917"
+    },
+    {
+     "date": "2026-11-24",
+     "title": "Board Meeting in Progress",
+     "flags": [
+      "Board meeting"
+     ],
+     "doc": "289897"
+    },
+    {
+     "date": "2026-11-12",
+     "title": "Board of Directors Meeting",
+     "flags": [
+      "Board meeting"
+     ],
+     "doc": "289051"
+    },
+    {
+     "date": "2026-10-01",
+     "title": "Material Information",
+     "flags": [
+      "Material"
+     ],
+     "doc": "284160"
+    }
+   ]
+  },
+  {
    "symbol": "LUCK",
    "quarter": {
     "label": "Q1 2027",
@@ -719,50 +771,6 @@
       "Board meeting"
      ],
      "doc": "285845"
-    }
-   ]
-  },
-  {
-   "symbol": "HCAR",
-   "quarter": {
-    "label": "Q2 2027",
-    "pat": 1447889.0,
-    "prev": 742175.0,
-    "change": 95.1
-   },
-   "flagged": 4,
-   "items": [
-    {
-     "date": "2026-11-25",
-     "title": "Financial Results for the Quarter Ended September 30, 2026 REVOKED",
-     "flags": [
-      "Results"
-     ],
-     "doc": "289917"
-    },
-    {
-     "date": "2026-11-24",
-     "title": "Board Meeting in Progress",
-     "flags": [
-      "Board meeting"
-     ],
-     "doc": "289897"
-    },
-    {
-     "date": "2026-11-12",
-     "title": "Board of Directors Meeting",
-     "flags": [
-      "Board meeting"
-     ],
-     "doc": "289051"
-    },
-    {
-     "date": "2026-10-01",
-     "title": "Material Information",
-     "flags": [
-      "Material"
-     ],
-     "doc": "284160"
     }
    ]
   },
