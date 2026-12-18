@@ -691,7 +691,7 @@ body{ font-family:var(--font); background:var(--bg); color:var(--text); min-heig
         </select>
         <button class="btn btn-ghost" style="font-size:12px" onclick="loadWeekFromPicker('')" title="Back to current data">↩ Current</button>
         <button class="btn btn-primary" onclick="runWeekly()">▶ Refresh</button>
-        <span style="font-size:10px;color:var(--text3);font-family:var(--mono);padding:4px 8px;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-sm)">v4.89</span>
+        <span style="font-size:10px;color:var(--text3);font-family:var(--mono);padding:4px 8px;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-sm)">v4.90</span>
       </div>
     </div>
     <div id="weekBanner" style="display:none;margin-bottom:10px;padding:7px 14px;background:var(--accent-dim);border-radius:var(--radius-sm);font-size:12px;color:var(--accent);font-family:var(--mono);border:1px solid var(--border2)"></div>
@@ -981,6 +981,7 @@ function momentumLabel(s,verdict){
 }
 function processAll(){
   return _rawData.map(s=>{
+    if(_viewingWeek&&_weekPrices[s.Symbol])s=Object.assign({},s,{Price:_weekPrices[s.Symbol]});
     const sym=s.Symbol; const z=computeZones(s); const sc=scoreRow(s); const p=parseFloat(s.Price)||0;
     const sc1=archiveScore(sym,0),sc2=archiveScore(sym,1),sc3=archiveScore(sym,2),sc4=archiveScore(sym,3);
     const scoreDelta=sc1!==null?sc-sc1:null;
@@ -1239,6 +1240,7 @@ async function forceArchive(){
 // ── WEEK PICKER ─────────────────────────
 let _archiveDates=[];
 let _viewingWeek=''; // '' = current, date string = past week
+let _weekPrices={}; // archived prices for the viewed week {Symbol: price}
 
 async function loadWeekPicker(){
   try{
@@ -1260,6 +1262,7 @@ async function loadWeekFromPicker(dateStr){
   if(!dateStr){
     // Return to current data
     _viewingWeek='';
+    _weekPrices={};
     await loadCSV();
     if(banner) banner.style.display='none';
     runWeekly();
@@ -1267,10 +1270,21 @@ async function loadWeekFromPicker(dateStr){
   }
   _viewingWeek=dateStr;
   try{
-    const res=await fetch(`https://raw.githubusercontent.com/${REPO}/main/archive/zones-${dateStr}.json?${Date.now()}`);
-    if(!res.ok) throw new Error('Zone archive not found for '+dateStr);
-    const data=await res.json();
+    const [zonesRes,csvRes]=await Promise.all([
+      fetch(`https://raw.githubusercontent.com/${REPO}/main/archive/zones-${dateStr}.json?${Date.now()}`),
+      fetch(`https://raw.githubusercontent.com/${REPO}/main/archive/${dateStr}.csv?${Date.now()}`)
+    ]);
+    if(!zonesRes.ok) throw new Error('Zone archive not found for '+dateStr);
+    const data=await zonesRes.json();
     _tpWeek=data;
+    _weekPrices={};
+    if(csvRes.ok){
+      const csv=await csvRes.text();
+      const lines=csv.split('\n');
+      const hdr=lines[0].split(',');
+      const si=hdr.findIndex(h=>h.trim()==='Symbol'),pi=hdr.findIndex(h=>h.trim()==='Price');
+      if(si>=0&&pi>=0)lines.slice(1).forEach(l=>{const c=l.split(',');if(c[si])_weekPrices[c[si].trim()]=c[pi]?.trim()||'';});
+    }
     if(banner){ banner.style.display='block'; banner.textContent=`📆 Viewing zones: ${dateStr} — click ↩ Current to return`; }
     runWeekly();
   }catch(e){ console.log('loadWeek error:',e.message); }
