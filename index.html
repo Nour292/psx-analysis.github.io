@@ -1689,7 +1689,12 @@ function tpWeekPlan(s){
       if(!sn)return live;
       const fr=tpFreeze(sn,live,sym,[]);
       if(fr){Object.defineProperty(fr,'_live',{value:live,enumerable:false});return fr;}
-      return live;
+      // History view: tpFreeze rejected (price moved past saved zones); still show archived zones
+      const o=Object.assign({},sn,{p:live.p,verdict:'WAIT',sortKey:99});
+      delete o.cut;
+      o.why='Price has moved past these levels since this week was saved.';
+      Object.defineProperty(o,'_live',{value:live,enumerable:false});
+      return o;
     }
     if(!tpWeekValid())return live;
     const sym=String(s.Symbol||'').toUpperCase(),sn=_tpWeek.plans[sym];
