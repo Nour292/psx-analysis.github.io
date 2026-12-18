@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T11:07:04Z",
+ "updated": "2026-12-18T10:40:36Z",
  "days": 90,
  "rows": [
   {
@@ -84,6 +84,98 @@
       "Board meeting"
      ],
      "doc": "286309"
+    }
+   ]
+  },
+  {
+   "symbol": "UBL",
+   "quarter": {
+    "label": "Q3 2026",
+    "pat": 30218818.0,
+    "prev": 34702768.0,
+    "change": -12.9
+   },
+   "flagged": 9,
+   "items": [
+    {
+     "date": "2026-12-18",
+     "title": "BOARD MEETING OTHER THAN FINANCIAL RESULTS OF UNITED BANK LIMITED (UBL)",
+     "flags": [
+      "Results",
+      "Board meeting"
+     ],
+     "doc": "291296"
+    },
+    {
+     "date": "2026-12-11",
+     "title": "Disclosure of Interest by a Director CEO, or Executive of a listed company and their Spouses and the Substantial Shareholders u/c 5.6.1.(d) of PSX Regulations",
+     "flags": [
+      "Insider"
+     ],
+     "doc": ""
+    },
+    {
+     "date": "2026-12-10",
+     "title": "Board Meeting Other Than Financial Results",
+     "flags": [
+      "Results",
+      "Board meeting"
+     ],
+     "doc": "290886"
+    },
+    {
+     "date": "2026-12-09",
+     "title": "DISCLOSURE OF MATERIAL INFORMATION",
+     "flags": [
+      "Material"
+     ],
+     "doc": "290792"
+    },
+    {
+     "date": "2026-12-04",
+     "title": "UPDATE ON UBL UAE BRANCHES",
+     "flags": [],
+     "doc": "290610"
+    },
+    {
+     "date": "2026-12-03",
+     "title": "EMERGENT BOARD MEETING OF UNITED BANK LIMITED",
+     "flags": [
+      "Board meeting"
+     ],
+     "doc": "290553"
+    },
+    {
+     "date": "2026-12-03",
+     "title": "DISCLOSURE OF MATERIAL INFORMATION",
+     "flags": [
+      "Material"
+     ],
+     "doc": "290521"
+    },
+    {
+     "date": "2026-11-06",
+     "title": "Disclosure of Interest by a Director CEO, or Executive of a listed company and their Spouses and the Substantial Shareholders u/c 5.6.1.(d) of PSX Regulations",
+     "flags": [
+      "Insider"
+     ],
+     "doc": ""
+    },
+    {
+     "date": "2026-10-16",
+     "title": "Financial Results for the Quarter ended 30 September 2026",
+     "flags": [
+      "Results"
+     ],
+     "doc": "285852"
+    },
+    {
+     "date": "2026-10-07",
+     "title": "Board Meeting of United Bank Limited (UBL)",
+     "flags": [
+      "Board meeting"
+     ],
+     "doc": "285150"
     }
    ]
   },
@@ -324,89 +416,6 @@
       "Material"
      ],
      "doc": "283434"
-    }
-   ]
-  },
-  {
-   "symbol": "UBL",
-   "quarter": {
-    "label": "Q3 2026",
-    "pat": 30218818.0,
-    "prev": 34702768.0,
-    "change": -12.9
-   },
-   "flagged": 8,
-   "items": [
-    {
-     "date": "2026-12-11",
-     "title": "Disclosure of Interest by a Director CEO, or Executive of a listed company and their Spouses and the Substantial Shareholders u/c 5.6.1.(d) of PSX Regulations",
-     "flags": [
-      "Insider"
-     ],
-     "doc": ""
-    },
-    {
-     "date": "2026-12-10",
-     "title": "Board Meeting Other Than Financial Results",
-     "flags": [
-      "Results",
-      "Board meeting"
-     ],
-     "doc": "290886"
-    },
-    {
-     "date": "2026-12-09",
-     "title": "DISCLOSURE OF MATERIAL INFORMATION",
-     "flags": [
-      "Material"
-     ],
-     "doc": "290792"
-    },
-    {
-     "date": "2026-12-04",
-     "title": "UPDATE ON UBL UAE BRANCHES",
-     "flags": [],
-     "doc": "290610"
-    },
-    {
-     "date": "2026-12-03",
-     "title": "EMERGENT BOARD MEETING OF UNITED BANK LIMITED",
-     "flags": [
-      "Board meeting"
-     ],
-     "doc": "290553"
-    },
-    {
-     "date": "2026-12-03",
-     "title": "DISCLOSURE OF MATERIAL INFORMATION",
-     "flags": [
-      "Material"
-     ],
-     "doc": "290521"
-    },
-    {
-     "date": "2026-11-06",
-     "title": "Disclosure of Interest by a Director CEO, or Executive of a listed company and their Spouses and the Substantial Shareholders u/c 5.6.1.(d) of PSX Regulations",
-     "flags": [
-      "Insider"
-     ],
-     "doc": ""
-    },
-    {
-     "date": "2026-10-16",
-     "title": "Financial Results for the Quarter ended 30 September 2026",
-     "flags": [
-      "Results"
-     ],
-     "doc": "285852"
-    },
-    {
-     "date": "2026-10-07",
-     "title": "Board Meeting of United Bank Limited (UBL)",
-     "flags": [
-      "Board meeting"
-     ],
-     "doc": "285150"
     }
    ]
   },
