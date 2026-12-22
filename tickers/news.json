@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T20:07:40Z",
+ "updated": "2026-12-22T11:51:44Z",
  "days": 90,
  "rows": [
   {
@@ -265,88 +265,6 @@
    ]
   },
   {
-   "symbol": "NICL",
-   "quarter": {
-    "label": "Q1 2027",
-    "pat": 666268.0,
-    "prev": 503516.0,
-    "change": 32.3
-   },
-   "flagged": 8,
-   "items": [
-    {
-     "date": "2026-12-17",
-     "title": "Notice of Closure of Share Transfer Books For Acquisition of Shares",
-     "flags": [
-      "Corporate action"
-     ],
-     "doc": "291162"
-    },
-    {
-     "date": "2026-11-24",
-     "title": "DISCLOSURE UNDER LISTING COMPANIES (ACQUISITION OF VOTING SHARES AND TAKEOVERS) REGULATIONS, 2017",
-     "flags": [
-      "Corporate action"
-     ],
-     "doc": "289808"
-    },
-    {
-     "date": "2026-11-05",
-     "title": "Notice of Corporate Briefing Session - Revised Schedule",
-     "flags": [],
-     "doc": "288646"
-    },
-    {
-     "date": "2026-11-03",
-     "title": "Disclosure of Material Information In accordance to the section 96 and 131 of the Securities Act 2015 and Clause 5.6.1(a) of the Rule Book of the Pakistan Stock Exchange Limited, we hereby convey the following information: he Company (NICL) has received",
-     "flags": [
-      "Material"
-     ],
-     "doc": "288511"
-    },
-    {
-     "date": "2026-10-20",
-     "title": "Un-audited Financial Results For The First Quarter Ended September 30, 2026",
-     "flags": [
-      "Results"
-     ],
-     "doc": "286161"
-    },
-    {
-     "date": "2026-10-14",
-     "title": "Resolutions Passed in the NICL Annual General Meeting held on October 14, 2026",
-     "flags": [
-      "Meeting"
-     ],
-     "doc": "285673"
-    },
-    {
-     "date": "2026-10-13",
-     "title": "Board Meeting and Closed Period",
-     "flags": [
-      "Board meeting"
-     ],
-     "doc": "285538"
-    },
-    {
-     "date": "2026-10-13",
-     "title": "Board Meeting and Closed Period REVOKED",
-     "flags": [
-      "Board meeting"
-     ],
-     "doc": "285537"
-    },
-    {
-     "date": "2026-09-22",
-     "title": "Notice of Annual General Meeting - NICL",
-     "flags": [
-      "Meeting"
-     ],
-     "doc": "283145"
-    }
-   ]
-  },
-  {
    "symbol": "SAZEW",
    "quarter": {
     "label": "Q1 2027",
@@ -497,6 +415,80 @@
    ]
   },
   {
+   "symbol": "NICL",
+   "quarter": {
+    "label": "Q1 2027",
+    "pat": 666268.0,
+    "prev": 503516.0,
+    "change": 32.3
+   },
+   "flagged": 7,
+   "items": [
+    {
+     "date": "2026-12-17",
+     "title": "Notice of Closure of Share Transfer Books For Acquisition of Shares",
+     "flags": [
+      "Corporate action"
+     ],
+     "doc": "291162"
+    },
+    {
+     "date": "2026-11-24",
+     "title": "DISCLOSURE UNDER LISTING COMPANIES (ACQUISITION OF VOTING SHARES AND TAKEOVERS) REGULATIONS, 2017",
+     "flags": [
+      "Corporate action"
+     ],
+     "doc": "289808"
+    },
+    {
+     "date": "2026-11-05",
+     "title": "Notice of Corporate Briefing Session - Revised Schedule",
+     "flags": [],
+     "doc": "288646"
+    },
+    {
+     "date": "2026-11-03",
+     "title": "Disclosure of Material Information In accordance to the section 96 and 131 of the Securities Act 2015 and Clause 5.6.1(a) of the Rule Book of the Pakistan Stock Exchange Limited, we hereby convey the following information: he Company (NICL) has received",
+     "flags": [
+      "Material"
+     ],
+     "doc": "288511"
+    },
+    {
+     "date": "2026-10-20",
+     "title": "Un-audited Financial Results For The First Quarter Ended September 30, 2026",
+     "flags": [
+      "Results"
+     ],
+     "doc": "286161"
+    },
+    {
+     "date": "2026-10-14",
+     "title": "Resolutions Passed in the NICL Annual General Meeting held on October 14, 2026",
+     "flags": [
+      "Meeting"
+     ],
+     "doc": "285673"
+    },
+    {
+     "date": "2026-10-13",
+     "title": "Board Meeting and Closed Period",
+     "flags": [
+      "Board meeting"
+     ],
+     "doc": "285538"
+    },
+    {
+     "date": "2026-10-13",
+     "title": "Board Meeting and Closed Period REVOKED",
+     "flags": [
+      "Board meeting"
+     ],
+     "doc": "285537"
+    }
+   ]
+  },
+  {
    "symbol": "AHCL",
    "quarter": {
     "label": "Q1 2027",
@@ -504,7 +496,7 @@
     "prev": 17737174.0,
     "change": -116.2
    },
-   "flagged": 6,
+   "flagged": 5,
    "items": [
     {
      "date": "2026-11-23",
@@ -551,14 +543,6 @@
       "Results"
      ],
      "doc": "283904"
-    },
-    {
-     "date": "2026-09-22",
-     "title": "BOARD MEETING / CLOSED PERIOD",
-     "flags": [
-      "Board meeting"
-     ],
-     "doc": "283202"
     }
    ]
   },
@@ -856,7 +840,7 @@
     "prev": 1546927.0,
     "change": 12.0
    },
-   "flagged": 3,
+   "flagged": 2,
    "items": [
     {
      "date": "2026-10-28",
@@ -871,14 +855,6 @@
      "title": "Board Meeting",
      "flags": [
       "Board meeting"
-     ],
-     "doc": ""
-    },
-    {
-     "date": "2026-09-22",
-     "title": "Credit of Interim Cash Dividend",
-     "flags": [
-      "Dividend"
      ],
      "doc": ""
     }
