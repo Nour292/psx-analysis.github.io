@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T17:36:24Z",
+ "updated": "2026-12-25T11:40:48Z",
  "days": 90,
  "rows": [
   {
@@ -265,88 +265,6 @@
    ]
   },
   {
-   "symbol": "SAZEW",
-   "quarter": {
-    "label": "Q1 2027",
-    "pat": 4035691.0,
-    "prev": 4417012.0,
-    "change": -8.6
-   },
-   "flagged": 8,
-   "items": [
-    {
-     "date": "2026-11-20",
-     "title": "Credit of Interim Cash Dividend for the year ending June 30, 2027",
-     "flags": [
-      "Dividend"
-     ],
-     "doc": ""
-    },
-    {
-     "date": "2026-11-03",
-     "title": "Clarification regarding News published in Electronic Media",
-     "flags": [
-      "Material"
-     ],
-     "doc": "288466"
-    },
-    {
-     "date": "2026-10-27",
-     "title": "SAZEW | Sazgar Engineering Works Limited - Financial Results for the quarter ended 2026-09-30",
-     "flags": [
-      "Results"
-     ],
-     "doc": ""
-    },
-    {
-     "date": "2026-10-26",
-     "title": "Board Meeting In Progress",
-     "flags": [
-      "Board meeting"
-     ],
-     "doc": ""
-    },
-    {
-     "date": "2026-10-19",
-     "title": "Board Meeting",
-     "flags": [
-      "Board meeting"
-     ],
-     "doc": ""
-    },
-    {
-     "date": "2026-10-08",
-     "title": "Credit of final cash dividend for the year ended June 30, 2026",
-     "flags": [
-      "Dividend"
-     ],
-     "doc": ""
-    },
-    {
-     "date": "2026-10-06",
-     "title": "Production and Sales data regarding Four Wheelers and Three Wheelers for the months of August & September 2026",
-     "flags": [],
-     "doc": "284743"
-    },
-    {
-     "date": "2026-10-06",
-     "title": "Material Information",
-     "flags": [
-      "Material"
-     ],
-     "doc": "284740"
-    },
-    {
-     "date": "2026-09-25",
-     "title": "Material Information",
-     "flags": [
-      "Material"
-     ],
-     "doc": "283434"
-    }
-   ]
-  },
-  {
    "symbol": "IPAK",
    "quarter": {
     "label": "Q1 2027",
@@ -485,6 +403,80 @@
       "Board meeting"
      ],
      "doc": "285537"
+    }
+   ]
+  },
+  {
+   "symbol": "SAZEW",
+   "quarter": {
+    "label": "Q1 2027",
+    "pat": 4035691.0,
+    "prev": 4417012.0,
+    "change": -8.6
+   },
+   "flagged": 7,
+   "items": [
+    {
+     "date": "2026-11-20",
+     "title": "Credit of Interim Cash Dividend for the year ending June 30, 2027",
+     "flags": [
+      "Dividend"
+     ],
+     "doc": ""
+    },
+    {
+     "date": "2026-11-03",
+     "title": "Clarification regarding News published in Electronic Media",
+     "flags": [
+      "Material"
+     ],
+     "doc": "288466"
+    },
+    {
+     "date": "2026-10-27",
+     "title": "SAZEW | Sazgar Engineering Works Limited - Financial Results for the quarter ended 2026-09-30",
+     "flags": [
+      "Results"
+     ],
+     "doc": ""
+    },
+    {
+     "date": "2026-10-26",
+     "title": "Board Meeting In Progress",
+     "flags": [
+      "Board meeting"
+     ],
+     "doc": ""
+    },
+    {
+     "date": "2026-10-19",
+     "title": "Board Meeting",
+     "flags": [
+      "Board meeting"
+     ],
+     "doc": ""
+    },
+    {
+     "date": "2026-10-08",
+     "title": "Credit of final cash dividend for the year ended June 30, 2026",
+     "flags": [
+      "Dividend"
+     ],
+     "doc": ""
+    },
+    {
+     "date": "2026-10-06",
+     "title": "Production and Sales data regarding Four Wheelers and Three Wheelers for the months of August & September 2026",
+     "flags": [],
+     "doc": "284743"
+    },
+    {
+     "date": "2026-10-06",
+     "title": "Material Information",
+     "flags": [
+      "Material"
+     ],
+     "doc": "284740"
     }
    ]
   },
