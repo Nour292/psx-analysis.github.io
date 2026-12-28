@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T17:54:31Z",
+ "updated": "2026-12-28T13:29:49Z",
  "days": 90,
  "rows": [
   {
@@ -104,8 +104,16 @@
     "prev": 34702768.0,
     "change": -12.9
    },
-   "flagged": 9,
+   "flagged": 10,
    "items": [
+    {
+     "date": "2026-12-28",
+     "title": "EMERGENT BOARD MEETING OF UNITED BANK LIMITED",
+     "flags": [
+      "Board meeting"
+     ],
+     "doc": "291670"
+    },
     {
      "date": "2026-12-18",
      "title": "BOARD MEETING OTHER THAN FINANCIAL RESULTS OF UNITED BANK LIMITED (UBL)",
@@ -275,6 +283,14 @@
    "flagged": 7,
    "items": [
     {
+     "date": "2026-12-28",
+     "title": "Disclosure of Interest by a Director CEO, or Executive of a listed company and their Spouses and the Substantial Shareholders u/c 5.6.1.(d) of PSX Regulations",
+     "flags": [
+      "Insider"
+     ],
+     "doc": ""
+    },
+    {
      "date": "2026-12-14",
      "title": "Disclosure of Interest by a Director CEO, or Executive of a listed company and their Spouses and the Substantial Shareholders u/c 5.6.1.(d) of PSX Regulations",
      "flags": [
@@ -289,14 +305,6 @@
       "Material"
      ],
      "doc": "290874"
-    },
-    {
-     "date": "2026-11-13",
-     "title": "Disclosure of Interest by a Director CEO, or Executive of a listed company and their Spouses and the Substantial Shareholders u/c 5.6.1.(d) of PSX Regulations",
-     "flags": [
-      "Insider"
-     ],
-     "doc": ""
     },
     {
      "date": "2026-11-06",
