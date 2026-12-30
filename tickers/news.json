@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T18:39:41Z",
+ "updated": "2026-12-30T12:03:08Z",
  "days": 90,
  "rows": [
   {
@@ -107,6 +107,14 @@
    "flagged": 10,
    "items": [
     {
+     "date": "2026-12-30",
+     "title": "Disclosure of Interest by a Director CEO, or Executive of a listed company and their Spouses and the Substantial Shareholders u/c 5.6.1.(d) of PSX Regulations",
+     "flags": [
+      "Insider"
+     ],
+     "doc": ""
+    },
+    {
      "date": "2026-12-28",
      "title": "EMERGENT BOARD MEETING OF UNITED BANK LIMITED",
      "flags": [
@@ -169,14 +177,6 @@
       "Material"
      ],
      "doc": "290521"
-    },
-    {
-     "date": "2026-11-06",
-     "title": "Disclosure of Interest by a Director CEO, or Executive of a listed company and their Spouses and the Substantial Shareholders u/c 5.6.1.(d) of PSX Regulations",
-     "flags": [
-      "Insider"
-     ],
-     "doc": ""
     },
     {
      "date": "2026-10-16",
@@ -489,64 +489,6 @@
    ]
   },
   {
-   "symbol": "AHCL",
-   "quarter": {
-    "label": "Q1 2027",
-    "pat": -2881303.0,
-    "prev": 17737174.0,
-    "change": -116.2
-   },
-   "flagged": 5,
-   "items": [
-    {
-     "date": "2026-11-23",
-     "title": "Arif Habib Corporation Limited - Notice of Corporate Briefing Session",
-     "flags": [],
-     "doc": "289736"
-    },
-    {
-     "date": "2026-11-04",
-     "title": "Credit of Final Cash Dividend",
-     "flags": [
-      "Dividend"
-     ],
-     "doc": "288576"
-    },
-    {
-     "date": "2026-10-30",
-     "title": "Announcement - Financial Results for the Quarter Ended 30th September 2026",
-     "flags": [
-      "Results"
-     ],
-     "doc": "287947"
-    },
-    {
-     "date": "2026-10-21",
-     "title": "BOARD MEETING / CLOSED PERIOD",
-     "flags": [
-      "Board meeting"
-     ],
-     "doc": "286303"
-    },
-    {
-     "date": "2026-10-06",
-     "title": "Notice of Annual General Meeting",
-     "flags": [
-      "Meeting"
-     ],
-     "doc": "284868"
-    },
-    {
-     "date": "2026-09-30",
-     "title": "Announcement - Financial Results for the Year Ended 30th June 2026",
-     "flags": [
-      "Results"
-     ],
-     "doc": "283904"
-    }
-   ]
-  },
-  {
    "symbol": "FCCL",
    "quarter": {
     "label": "Q1 2027",
@@ -721,6 +663,56 @@
    ]
   },
   {
+   "symbol": "AHCL",
+   "quarter": {
+    "label": "Q1 2027",
+    "pat": -2881303.0,
+    "prev": 17737174.0,
+    "change": -116.2
+   },
+   "flagged": 4,
+   "items": [
+    {
+     "date": "2026-11-23",
+     "title": "Arif Habib Corporation Limited - Notice of Corporate Briefing Session",
+     "flags": [],
+     "doc": "289736"
+    },
+    {
+     "date": "2026-11-04",
+     "title": "Credit of Final Cash Dividend",
+     "flags": [
+      "Dividend"
+     ],
+     "doc": "288576"
+    },
+    {
+     "date": "2026-10-30",
+     "title": "Announcement - Financial Results for the Quarter Ended 30th September 2026",
+     "flags": [
+      "Results"
+     ],
+     "doc": "287947"
+    },
+    {
+     "date": "2026-10-21",
+     "title": "BOARD MEETING / CLOSED PERIOD",
+     "flags": [
+      "Board meeting"
+     ],
+     "doc": "286303"
+    },
+    {
+     "date": "2026-10-06",
+     "title": "Notice of Annual General Meeting",
+     "flags": [
+      "Meeting"
+     ],
+     "doc": "284868"
+    }
+   ]
+  },
+  {
    "symbol": "BOP",
    "quarter": {
     "label": "Q3 2026",
@@ -823,12 +815,6 @@
       "Dividend"
      ],
      "doc": "285656"
-    },
-    {
-     "date": "2026-09-30",
-     "title": "Submission of Mandatory Shariah Disclosures",
-     "flags": [],
-     "doc": "283952"
     }
    ]
   },
