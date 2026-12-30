@@ -206,7 +206,7 @@ input[type="date"]::-webkit-calendar-picker-indicator{filter:brightness(0) inver
     <a href="portfolio.html" class="back-btn">← Portfolio</a>
     <span style="font-size:18px">💰</span>
     <span class="header-title">Finance</span>
-    <span style="font-size:10px;color:var(--text3);font-family:var(--mono);margin-left:4px">v4.13</span>
+    <span style="font-size:10px;color:var(--text3);font-family:var(--mono);margin-left:4px">v4.14</span>
     <span class="header-status" id="loadStatus"><span class="spinner"></span>Loading…</span>
     <button class="refresh-btn" onclick="loadAll()">↺ Refresh</button>
     <button class="theme-btn" onclick="toggleTheme()" id="themeBtn">☀️</button>
@@ -732,8 +732,8 @@ function renderCreditTotals(rows){
   let totalDebit=0,totalCredit=0;
   rows.forEach(r=>{totalDebit+=_n(r['Debit']);totalCredit+=_n(r['Credit']);});
   const net=totalDebit-totalCredit;
-  const netCol=net>0?'var(--emerald)':net<0?'var(--rose)':'var(--text3)';
-  const netLabel=net>0?'You will receive':net<0?'You owe':'Settled';
+  const netCol=net>0?'var(--rose)':net<0?'var(--emerald)':'var(--text3)';
+  const netLabel=net>0?'You owe':net<0?'You will receive':'Settled';
   const ts='border-top:2px solid var(--border2);background:var(--surface2);';
   const ms='font-family:var(--mono);font-weight:700;font-size:13px;';
   const ls='font-size:10px;color:var(--text3);text-transform:uppercase;letter-spacing:.7px;font-weight:600;padding:7px 12px;';
