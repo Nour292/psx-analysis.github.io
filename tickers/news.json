@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T18:20:20Z",
+ "updated": "2026-12-31T12:32:50Z",
  "days": 90,
  "rows": [
   {
@@ -107,6 +107,14 @@
    "flagged": 10,
    "items": [
     {
+     "date": "2026-12-31",
+     "title": "EMERGENT BOARD MEETING OF UNITED BANK LIMITED",
+     "flags": [
+      "Board meeting"
+     ],
+     "doc": "291878"
+    },
+    {
      "date": "2026-12-30",
      "title": "Disclosure of Interest by a Director CEO, or Executive of a listed company and their Spouses and the Substantial Shareholders u/c 5.6.1.(d) of PSX Regulations",
      "flags": [
@@ -185,14 +193,6 @@
       "Results"
      ],
      "doc": "285852"
-    },
-    {
-     "date": "2026-10-07",
-     "title": "Board Meeting of United Bank Limited (UBL)",
-     "flags": [
-      "Board meeting"
-     ],
-     "doc": "285150"
     }
    ]
   },
@@ -553,58 +553,6 @@
    ]
   },
   {
-   "symbol": "HCAR",
-   "quarter": {
-    "label": "Q2 2027",
-    "pat": 1447889.0,
-    "prev": 742175.0,
-    "change": 95.1
-   },
-   "flagged": 5,
-   "items": [
-    {
-     "date": "2026-12-17",
-     "title": "Disclosure of Material Information",
-     "flags": [
-      "Material"
-     ],
-     "doc": "291229"
-    },
-    {
-     "date": "2026-11-25",
-     "title": "Financial Results for the Quarter Ended September 30, 2026 REVOKED",
-     "flags": [
-      "Results"
-     ],
-     "doc": "289917"
-    },
-    {
-     "date": "2026-11-24",
-     "title": "Board Meeting in Progress",
-     "flags": [
-      "Board meeting"
-     ],
-     "doc": "289897"
-    },
-    {
-     "date": "2026-11-12",
-     "title": "Board of Directors Meeting",
-     "flags": [
-      "Board meeting"
-     ],
-     "doc": "289051"
-    },
-    {
-     "date": "2026-10-01",
-     "title": "Material Information",
-     "flags": [
-      "Material"
-     ],
-     "doc": "284160"
-    }
-   ]
-  },
-  {
    "symbol": "LUCK",
    "quarter": {
     "label": "Q1 2027",
@@ -765,6 +713,50 @@
       "Board meeting"
      ],
      "doc": "285845"
+    }
+   ]
+  },
+  {
+   "symbol": "HCAR",
+   "quarter": {
+    "label": "Q2 2027",
+    "pat": 1447889.0,
+    "prev": 742175.0,
+    "change": 95.1
+   },
+   "flagged": 4,
+   "items": [
+    {
+     "date": "2026-12-17",
+     "title": "Disclosure of Material Information",
+     "flags": [
+      "Material"
+     ],
+     "doc": "291229"
+    },
+    {
+     "date": "2026-11-25",
+     "title": "Financial Results for the Quarter Ended September 30, 2026 REVOKED",
+     "flags": [
+      "Results"
+     ],
+     "doc": "289917"
+    },
+    {
+     "date": "2026-11-24",
+     "title": "Board Meeting in Progress",
+     "flags": [
+      "Board meeting"
+     ],
+     "doc": "289897"
+    },
+    {
+     "date": "2026-11-12",
+     "title": "Board of Directors Meeting",
+     "flags": [
+      "Board meeting"
+     ],
+     "doc": "289051"
     }
    ]
   },
