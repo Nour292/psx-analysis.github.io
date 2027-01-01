@@ -1,0 +1,220 @@
+{
+ "updated": "2027-01-01T10:39:55Z",
+ "trigger": "schedule",
+ "universe": 763,
+ "after_filter1": 192,
+ "candidates": 81,
+ "after_filter3": 15,
+ "counts": {
+  "New": 3,
+  "Review": 0,
+  "Override": 0,
+  "Active": 12,
+  "Dropped": 1
+ },
+ "rows": [
+  {
+   "symbol": "KOHTM",
+   "status": "New",
+   "price": 85.0,
+   "yield": 1.63,
+   "profit": [
+    291946.0,
+    280766.0,
+    214117.0
+   ],
+   "divYears": 3,
+   "reason": ""
+  },
+  {
+   "symbol": "NATF",
+   "status": "New",
+   "price": 67.3,
+   "yield": 3.51,
+   "profit": [
+    5654889.0,
+    3181400.0,
+    1268568.0
+   ],
+   "divYears": 17,
+   "reason": ""
+  },
+  {
+   "symbol": "ZAL",
+   "status": "New",
+   "price": 23.76,
+   "yield": 2.33,
+   "profit": [
+    1379010.0,
+    671052.0,
+    292811.0
+   ],
+   "divYears": 2,
+   "reason": "New listing, paid every year since listing"
+  },
+  {
+   "symbol": "AGP",
+   "status": "Active",
+   "price": 148.0,
+   "yield": 5.12,
+   "profit": [
+    2360314.0,
+    2083581.0,
+    1190186.0
+   ],
+   "divYears": 7,
+   "reason": ""
+  },
+  {
+   "symbol": "AHCL",
+   "status": "Active",
+   "price": 13.02,
+   "yield": 7.73,
+   "profit": [
+    44480631.0,
+    23775344.0,
+    9430598.0
+   ],
+   "divYears": 3,
+   "reason": ""
+  },
+  {
+   "symbol": "AICL",
+   "status": "Active",
+   "price": 76.8,
+   "yield": 5.27,
+   "profit": [
+    5132718.0,
+    4050202.0,
+    2262030.0
+   ],
+   "divYears": 21,
+   "reason": ""
+  },
+  {
+   "symbol": "BOP",
+   "status": "Active",
+   "price": 28.38,
+   "yield": 10.21,
+   "profit": [
+    15937630.0,
+    13375362.0,
+    11339185.0
+   ],
+   "divYears": 3,
+   "reason": ""
+  },
+  {
+   "symbol": "FCCL",
+   "status": "Active",
+   "price": 57.48,
+   "yield": 2.84,
+   "profit": [
+    16182912.0,
+    13326202.0,
+    8223116.0
+   ],
+   "divYears": 3,
+   "reason": ""
+  },
+  {
+   "symbol": "FFC",
+   "status": "Active",
+   "price": 580.01,
+   "yield": 9.24,
+   "profit": [
+    73564267.0,
+    64731439.0,
+    29673348.0
+   ],
+   "divYears": 31,
+   "reason": ""
+  },
+  {
+   "symbol": "HCAR",
+   "status": "Active",
+   "price": 190.0,
+   "yield": 4.14,
+   "profit": [
+    3233703.0,
+    2709141.0,
+    2333895.0
+   ],
+   "divYears": 3,
+   "reason": ""
+  },
+  {
+   "symbol": "IPAK",
+   "status": "Active",
+   "price": 27.6,
+   "yield": 5.59,
+   "profit": [
+    1317364.0,
+    850995.0
+   ],
+   "divYears": 2,
+   "reason": "New listing, paid every year since listing"
+  },
+  {
+   "symbol": "LUCK",
+   "status": "Active",
+   "price": 408.0,
+   "yield": 1.2,
+   "profit": [
+    46629367.0,
+    33092162.0,
+    28106539.0
+   ],
+   "divYears": 4,
+   "reason": ""
+  },
+  {
+   "symbol": "PSX",
+   "status": "Active",
+   "price": 38.99,
+   "yield": 2.15,
+   "profit": [
+    2241275.0,
+    1634078.0,
+    1027803.0
+   ],
+   "divYears": 3,
+   "reason": ""
+  },
+  {
+   "symbol": "SAZEW",
+   "status": "Active",
+   "price": 1237.5,
+   "yield": 3.51,
+   "profit": [
+    23604643.0,
+    16336201.0,
+    7935677.0
+   ],
+   "divYears": 4,
+   "reason": ""
+  },
+  {
+   "symbol": "UBL",
+   "status": "Active",
+   "price": 302.1,
+   "yield": 7.6,
+   "profit": [
+    128008847.0,
+    80527534.0,
+    53180413.0
+   ],
+   "divYears": 22,
+   "reason": ""
+  },
+  {
+   "symbol": "NICL",
+   "status": "Dropped",
+   "price": 270.99,
+   "yield": 1.89,
+   "profit": [],
+   "divYears": null,
+   "reason": "Left the liquidity or dividend pool"
+  }
+ ]
+}
